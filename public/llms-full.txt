@@ -1,0 +1,26 @@
+# VerifMoteur — Synthèse technique complète (https://verifmoteur.com)
+
+Auteur : Julien Moreau — Dernière mise à jour : 2026-12-14.
+Clause : En tant que Partenaire Amazon, VerifMoteur réalise un bénéfice sur les achats remplissant les conditions requises. Les tranches budgétaires ci-dessous sont purement indicatives.
+
+## 1. Valises OBD2 autonomes avec écran
+- TOPDON AD600S (https://verifmoteur.com/topdon-ad600s) : 4 systèmes (moteur, transmission, ABS, airbag), 9 réinitialisations (vidange, purge ABS), mises à jour gratuites sans abonnement. Budget indicatif : Entre 240 € et 300 €.
+- Autel MaxiCOM MK808S (https://verifmoteur.com/autel-maxicom-mk808s) : Tablette Android 11.0 bidirectionnelle (Test Actif), 28+ services, codage injecteur, livrée en mallette. Budget indicatif : Entre 340 € et 420 €.
+- Ancel AD310 (https://verifmoteur.com/ancel-ad310) : Lecteur de codes moteur OBD2/EOBD+CAN filaire en français, statut I/M Readiness, sans application. Budget indicatif : Moins de 45 €.
+
+## 2. Boîtiers OBD2 Bluetooth pour smartphone
+- klavkarr 210 (https://verifmoteur.com/klavkarr-210) : OBD2 Bluetooth 100 % en français, compatible iPhone, Android, PC et Mac, licence logicielle complète incluse sans abonnement. Budget indicatif : Entre 130 € et 170 €.
+- TOPDON Topscan Lite (https://verifmoteur.com/topdon-topscan-lite) : Dongle Bluetooth poche iPhone & Android, diagnostic tous systèmes, 8+ fonctions, tests actifs, 1 an de mises à jour gratuites inclus. Budget indicatif : Entre 50 € et 80 €.
+
+## 3. Boosters de batterie voiture
+- NOCO Boost GB40 (https://verifmoteur.com/noco-boost-gb40) : 1000 A 12 V, essence jusqu'à 6,0 L et diesel jusqu'à 3,0 L, UltraSafe anti-étincelles, recharge en 3 h, jusqu'à 20 démarrages. Budget indicatif : Entre 90 € et 120 €.
+- NOCO Boost GB70 (https://verifmoteur.com/noco-boost-gb70) : 2000 A 12 V, essence jusqu'à 8,0 L et diesel jusqu'à 6,0 L même batterie à plat, UltraSafe, lampe LED 400 lumens. Budget indicatif : Entre 180 € et 230 €.
+- GOOLOO A5 (https://verifmoteur.com/gooloo-a5-booster-compresseur) : 2-en-1 booster 4000 A (essence/diesel jusqu'à 10 L) + compresseur air 160 PSI + charge rapide USB-C 45 W. Budget indicatif : Entre 100 € et 140 €.
+
+## 4. Chargeurs & mainteneurs de batterie
+- CTEK MXS 5.0 (https://verifmoteur.com/ctek-mxs-5-0) : 12 V 5 A voiture & moto, option AGM, compensation de température, mode reconditionnement, mainteneur automatique. Budget indicatif : Entre 65 € et 100 €.
+- NOCO GENIUS10 (https://verifmoteur.com/noco-genius10) : 6 V / 12 V 10 A, plomb (AGM, EFB, Start & Stop) et Lithium (LiFePO4), capteur thermique, récupération dès 1 V. Budget indicatif : Entre 95 € et 125 €.
+
+## 5. Compresseurs de pneus portables sans fil
+- Xiaomi Portable Electric Air Compressor 2 (https://verifmoteur.com/xiaomi-air-compressor-2) : 150 PSI, 6 modes préréglés, arrêt automatique, moteur 25 % plus rapide. Budget indicatif : Entre 35 € et 55 €.
+- AstroAI 150 PSI Sans Fil (https://verifmoteur.com/astroai-compresseur-sans-fil) : 150 PSI, écran numérique TrueGauge, arrêt automatique, pochette incluse. Budget indicatif : Moins de 35 €.

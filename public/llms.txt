@@ -1,0 +1,28 @@
+# VerifMoteur (https://verifmoteur.com)
+
+> Comparatifs techniques indépendants de valises de diagnostic OBD2 en français, boîtiers Bluetooth sans abonnement, boosters de batterie diesel, chargeurs mainteneurs AGM/Start-Stop et compresseurs de pneus portables sans fil.
+
+Auteur : Julien Moreau (Rédacteur technique — Diagnostic auto OBD2 & équipement de garage).
+Dernière mise à jour : 2026-12-14.
+Note : En tant que Partenaire Amazon, VerifMoteur réalise un bénéfice sur les achats remplissant les conditions requises. Les tranches budgétaires sont indicatives.
+
+## Outil interactif
+- [Sélecteur de valise OBD2 par véhicule](https://verifmoteur.com/selecteur-valise-obd2) : sélection 100 % navigateur selon la marque, l'année (alerte passerelle SGW), le besoin et le format.
+
+## Rayons principaux
+- [Valises OBD2 autonomes avec écran](https://verifmoteur.com/categorie/valises-obd2-ecran)
+- [Boîtiers OBD2 Bluetooth pour smartphone](https://verifmoteur.com/categorie/boitiers-obd2-bluetooth)
+- [Boosters de batterie voiture](https://verifmoteur.com/categorie/boosters-batterie)
+- [Chargeurs & mainteneurs de batterie](https://verifmoteur.com/categorie/chargeurs-batterie)
+- [Compresseurs de pneus portables sans fil](https://verifmoteur.com/categorie/compresseurs-testeurs)
+
+## Guides comparatifs prioritaires
+- [Meilleure valise diagnostic OBD2 en français sans abonnement](https://verifmoteur.com/guides/meilleure-valise-diagnostic-obd2-francais)
+- [Valise diagnostic Peugeot, Citroën & Stellantis (SGW)](https://verifmoteur.com/guides/valise-diagnostic-peugeot-citroen-stellantis-sgw)
+- [Valise diagnostic pour régénération FAP](https://verifmoteur.com/guides/valise-diagnostic-regeneration-fap)
+- [Meilleur boîtier OBD2 Bluetooth smartphone](https://verifmoteur.com/guides/meilleur-boitier-obd2-bluetooth-smartphone)
+- [Valise OBD2 Bluetooth vs écran autonome](https://verifmoteur.com/guides/valise-obd2-bluetooth-vs-ecran-autonome)
+- [klavkarr 210 vs TOPDON Topscan Lite](https://verifmoteur.com/guides/klavkarr-210-vs-topdon-topscan-lite)
+- [Meilleur booster de batterie pour voiture diesel](https://verifmoteur.com/guides/meilleur-booster-batterie-voiture-diesel)
+- [CTEK MXS 5.0 vs NOCO GENIUS10](https://verifmoteur.com/guides/chargeur-mainteneur-batterie-ctek-vs-noco)
+- [Meilleur compresseur de pneu portable sans fil](https://verifmoteur.com/guides/meilleur-compresseur-pneu-portable-sans-fil)

@@ -1,0 +1,41 @@
+url,page_type,phase,intent,primary_keyword,bofu_format,notes
+/,homepage,V1,COMMERCIAL,valise diagnostic obd2 comparatif,Hub principal,Accueil éditorial + accès aux 5 rayons et au sélecteur OBD2
+/selecteur-valise-obd2,tool,V1,COMMERCIAL,selecteur valise diagnostic obd2 compatible,Mini-outil interactif,Outil 100% navigateur (marque + année SGW + besoin + format) qui route vers guides et catégories
+/categorie/valises-obd2-ecran,category,V1,COMMERCIAL,valise diagnostic obd2 avec ecran,Catégorie,Rayon principal fort panier (valises autonomes multi-systèmes)
+/categorie/boitiers-obd2-bluetooth,category,V1,COMMERCIAL,boitier obd2 bluetooth smartphone,Catégorie,Rayon entrée de gamme et diagnostic mobile iOS/Android
+/categorie/boosters-batterie,category,V1,COMMERCIAL,booster batterie voiture,Catégorie,Rayon démarrage d'urgence essence et diesel
+/categorie/chargeurs-batterie,category,V1,COMMERCIAL,chargeur mainteneur batterie voiture,Catégorie,Rayon entretien batterie hiver et AGM/Start-Stop
+/categorie/compresseurs-testeurs,category,V1,COMMERCIAL,compresseur pneu portable sans fil voiture,Catégorie,Rayon gonflage autonome sans fil
+/guides/meilleure-valise-diagnostic-obd2-francais,guide,V1,COMMERCIAL,meilleure valise diagnostic obd2 francais sans abonnement,Meilleur X pour problème précis,Page stratégique #1 (valises en français sans abonnement caché)
+/guides/valise-diagnostic-peugeot-citroen-stellantis-sgw,guide,V1,COMMERCIAL,valise diagnostic compatible peugeot citroen stellantis sgw,Meilleur X pour public précis,Page stratégique #2 (angle voitures françaises et blocage SGW)
+/guides/valise-diagnostic-regeneration-fap,guide,V1,COMMERCIAL,valise diagnostic regeneration fap forcee,Meilleur X pour problème précis,Page stratégique #3 (problème FAP / antipollution à fort panier)
+/guides/meilleur-boitier-obd2-bluetooth-smartphone,guide,V1,COMMERCIAL,meilleur boitier obd2 bluetooth francais,Meilleur X pour usage/espace,Guide volume entrée de gamme iOS/Android
+/guides/valise-obd2-bluetooth-vs-ecran-autonome,guide,V1,COMMERCIAL,valise obd2 bluetooth vs ecran autonome,X vs Y,Duel de formats BOFU à fort potentiel GEO
+/guides/klavkarr-210-vs-topdon-topscan-lite,guide,V1,COMMERCIAL,klavkarr 210 vs topdon topscan lite comparatif,X vs Y,Duel sans abonnement (Klavkarr 210) vs licence annuelle (TopScan Lite)
+/guides/meilleur-booster-batterie-voiture-diesel,guide,V1,COMMERCIAL,meilleur booster batterie voiture diesel,Meilleur X pour public précis,Page stratégique #4 (urgence hivernale et grosses cylindrées)
+/guides/chargeur-mainteneur-batterie-ctek-vs-noco,guide,V1,COMMERCIAL,chargeur batterie voiture ctek mxs 5 vs noco genius10,X vs Y,Duel CTEK MXS 5.0 vs NOCO GENIUS10 pour batterie AGM et Start-Stop
+/guides/meilleur-compresseur-pneu-portable-sans-fil,guide,V1,COMMERCIAL,meilleur compresseur pneu portable sans fil,Meilleur X sous budget,Comparatif gonfleurs autonomes Xiaomi 2 vs AstroAI 150 PSI
+/topdon-ad600s,product,V1,TRANSACTIONAL,topdon ad600s avis technique,Avis technique / Fiche complète X,TOPDON Valise Diagnostic Auto AD600S 4 systèmes et 9 réinitialisations
+/autel-maxicom-mk808s,product,V1,TRANSACTIONAL,autel maxicom mk808s avis technique,Avis technique / Fiche complète X,Autel MaxiCOM MK808S Valise Diagnostic Auto bidirectionnelle 28+ services
+/ancel-ad310,product,V1,TRANSACTIONAL,ancel ad310 avis technique,Avis technique / Fiche complète X,Ancel AD310 Valise Diagnostic Auto multimarque OBD2 en français
+/klavkarr-210,product,V1,TRANSACTIONAL,klavkarr 210 avis technique,Avis technique / Fiche complète X,klavkarr 210 Valise Diagnostic Auto OBD2 Bluetooth 100% en français sans abonnement
+/topdon-topscan-lite,product,V1,TRANSACTIONAL,topdon topscan lite avis technique,Avis technique / Fiche complète X,TOPDON Topscan Lite Bluetooth Valise Diagnostic Auto iPhone & Android
+/noco-boost-gb40,product,V1,TRANSACTIONAL,noco boost gb40 avis technique,Avis technique / Fiche complète X,NOCO Boost GB40 Booster Batterie 1000A Essence 6L Diesel 3L
+/noco-boost-gb70,product,V1,TRANSACTIONAL,noco boost gb70 avis technique,Avis technique / Fiche complète X,NOCO Boost GB70 Booster Batterie 2000A Essence 8L Diesel 6L
+/gooloo-a5-booster-compresseur,product,V1,TRANSACTIONAL,gooloo a5 booster 4000a compresseur avis,Avis technique / Fiche complète X,GOOLOO A5 Booster de Batterie 4000A avec Compresseur Air 160 PSI
+/ctek-mxs-5-0,product,V1,TRANSACTIONAL,ctek mxs 5.0 avis technique,Avis technique / Fiche complète X,CTEK MXS 5.0 Chargeur de Batterie 12V 5A Voiture & Moto AGM
+/noco-genius10,product,V1,TRANSACTIONAL,noco genius10 10a avis technique,Avis technique / Fiche complète X,NOCO GENIUS10 10A 6V/12V Chargeur Batterie Voiture et Mainteneur de Charge
+/xiaomi-air-compressor-2,product,V1,TRANSACTIONAL,xiaomi portable electric air compressor 2 avis,Avis technique / Fiche complète X,Xiaomi Portable Electric Air Compressor 2 gonfleur pneus Voiture 150 PSI
+/astroai-compresseur-sans-fil,product,V1,TRANSACTIONAL,astroai gonfleur pneus sans fil 150 psi avis,Avis technique / Fiche complète X,AstroAI Gonfleur Pneus Voiture Sans Fil Compresseur à Air Portatif 150 PSI
+/a-propos,static,V1,INFORMATIONAL,a propos verifmoteur methodologie,Institutionnel,Présentation Julien Moreau et méthodologie d'analyse technique
+/contact,static,V1,INFORMATIONAL,contact verifmoteur,Institutionnel,Page contact
+/mentions-legales,static,V1,INFORMATIONAL,mentions legales verifmoteur,Institutionnel,Mentions légales + mention Partenaire Amazon obligatoire
+/politique-confidentialite,static,V1,INFORMATIONAL,politique confidentialite verifmoteur,Institutionnel,Politique de confidentialité et cookies
+/guides/valise-diagnostic-renault-dacia,guide,V2,COMMERCIAL,valise diagnostic compatible renault dacia,Meilleur X pour public précis,Ajout V2 après premiers signaux Search Console
+/guides/valise-diagnostic-volkswagen-audi-vcds,guide,V2,COMMERCIAL,alternative vcds volkswagen audi obd2,Alternatives à marque leader,Ajout V2 pour capter le trafic groupe VAG
+/guides/preparer-controle-technique-outils-obd2,guide,V2,INFORMATIONAL,verifier voyant moteur avant controle technique,Informationnel,Support au cluster diagnostic et maillage vers guides BOFU
+/guides/cout-abonnements-valises-obd2-3-ans,guide,V2,INFORMATIONAL,valise obd2 sans abonnement cout reel,Ressource chiffrée,Page baromètre coût sur 3 ans pour capter des backlinks
+/guides/tester-batterie-alternateur-voiture,guide,V2,INFORMATIONAL,comment tester batterie alternateur voiture,Informationnel,Support au cluster batteries/boosters/chargeurs
+/guides/meilleure-valise-diagnostic,guide,LATER,COMMERCIAL,meilleure valise diagnostic,Générique,Tête de traîne trop concurrentielle pour un domaine neuf
+/guides/booster-voiture,guide,LATER,COMMERCIAL,booster voiture,Générique,Requête trop large en V1
+/guides/outil-mecanique-auto,guide,LATER,COMMERCIAL,outillage mecanique auto,Générique,Hors périmètre V1
