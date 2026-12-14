@@ -10,7 +10,7 @@ export const GUIDES: Guide[] = [
     category: "valises-obd2-ecran",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "7 min",
+    readingTime: "8 min",
     image: "/images/topdon-ad600s.webp",
     imageAlt: "Valise de diagnostic auto OBD2 autonome en français posée sur un établi",
     answerFirst:
@@ -60,25 +60,50 @@ export const GUIDES: Guide[] = [
       {
         heading: "Pourquoi vérifier le coût des mises à jour avant d'acheter",
         paragraphs: [
-          "De nombreux automobilistes achètent un boîtier d'entrée de gamme avant de découvrir, douze mois plus tard, qu'un abonnement annuel est requis pour conserver les fonctions d'entretien. Sur trois ans, une valise vendue sans abonnement dès le départ revient souvent moins cher et reste utilisable à tout moment sans renouvellement forcé.",
-          "Avant de choisir, identifiez précisément vos besoins réels : simple lecture d'un voyant moteur avant le contrôle technique, effacement d'un défaut ABS/Airbag après réparation, ou opérations mécaniques poussées comme le codage d'injecteurs.",
+          "De nombreux automobilistes achètent un boîtier OBD2 d'entrée de gamme attiré par un ticket d'entrée bas, avant de découvrir douze mois plus tard qu'un renouvellement annuel est nécessaire pour conserver les fonctions d'entretien ou l'accès complet aux marques. Sur un horizon de trois à cinq ans, une valise vendue sans abonnement dès le départ revient souvent moins cher et reste pleinement opérationnelle dans le garage sans échéance à surveiller.",
+          "Avant de comparer les fiches techniques, clarifiez votre besoin réel : s'agit-il simplement de comprendre un voyant moteur orange avant le contrôle technique, d'effacer un défaut ABS ou Airbag après avoir remplacé un capteur de roue, ou de réaliser des opérations d'atelier comme une purge de bloc ABS ou un codage d'injecteurs ? Chaque niveau d'intervention correspond à une architecture logicielle bien distincte.",
         ],
       },
       {
-        heading: "Les 3 niveaux de valises OBD2 à connaître",
+        heading: "Les 3 niveaux de valises OBD2 à connaître avant de trancher",
         paragraphs: [
-          "Toutes les valises ne dialoguent pas avec les mêmes calculateurs de la voiture. Confondre un lecteur moteur OBD2 standard et une valise multi-systèmes est la première source de déception.",
+          "Toutes les valises ne dialoguent pas avec les mêmes calculateurs de la voiture. Confondre un lecteur moteur OBD2 normalisé (limité au groupe motopropulseur) et une valise multi-systèmes est la première cause de déception après réception.",
         ],
         bullets: [
-          "Lecteur moteur OBD2 (ex. Ancel AD310) : lit et efface les défauts moteur normalisés (norme essence ≥ 2001, diesel ≥ 2004), vérifie l'état antipollution I/M Readiness. Ne touche pas à l'ABS ni à l'Airbag.",
-          "Valise 4 systèmes + réinitialisations (ex. TOPDON AD600S) : ajoute l'ABS, l'Airbag et la transmission, ainsi que 9 fonctions de maintenance (vidange, purge ABS) sans abonnement annuel.",
-          "Tablette bidirectionnelle (ex. Autel MaxiCOM MK808S) : permet les tests actifs d'actionneurs et plus de 28 services dont le codage injecteur pour les bricoleurs avertis.",
+          "Niveau 1 — Lecteur moteur OBD2/EOBD (ex. Ancel AD310) : interroge uniquement le calculateur moteur normalisé (essence à partir de 2001, diesel à partir de 2004 en Europe). Il lit et efface les codes défauts P0xxx, affiche les données capteurs en direct et contrôle l'état antipollution I/M Readiness. Il n'accède ni à l'ABS, ni à l'Airbag, ni aux remises à zéro de vidange.",
+          "Niveau 2 — Valise 4 systèmes + réinitialisations (ex. TOPDON AD600S) : ajoute le dialogue avec les calculateurs ABS, Airbag (SRS) et transmission automatique, ainsi que 9 fonctions de maintenance courantes (remise à zéro vidange, purge de frein ABS, suivi tension batterie), le tout avec mises à jour gratuites sans abonnement annuel.",
+          "Niveau 3 — Tablette bidirectionnelle atelier (ex. Autel MaxiCOM MK808S) : débloque les tests actifs d'actionneurs (piloter un ventilateur, une vanne ou un relais depuis l'écran) et plus de 28 fonctions de service incluant le codage d'injecteurs pour les bricoleurs avertis qui assurent eux-mêmes l'entretien lourd.",
         ],
       },
       {
-        heading: "Qualité du français et prise en main sur le terrain",
+        heading: "Arbre de décision : quelle valise selon votre profil ?",
         paragraphs: [
-          "Une mauvaise traduction automatique de code défaut complique le diagnostic. Le klavkarr 210 se distingue particulièrement par son logiciel conçu en français, utilisable aussi bien sur téléphone que sur ordinateur. Côté valises autonomes, l'Ancel AD310 et la TOPDON AD600S offrent une navigation directe sans installation d'application.",
+          "Pour éviter d'acheter un appareil sous-dimensionné ou inutilement complexe, basez votre décision sur l'usage le plus exigeant que vous prévoyez au cours des trois prochaines années :",
+        ],
+        bullets: [
+          "Si votre priorité est un budget maîtrisé (moins de 45 €) uniquement pour lire un voyant moteur et vérifier l'état I/M Readiness sans smartphone → Ancel AD310.",
+          "Si votre priorité est une interface 100 % en français sans abonnement, utilisable aussi bien sur iPhone, Android, PC ou Mac pour le diagnostic moteur OBD2 → klavkarr 210.",
+          "Si vous entretenez vous-même votre voiture (vidange, capteurs ABS, voyant Airbag, freins) et voulez un outil autonome sans frais récurrents → TOPDON AD600S.",
+          "Si vous intervenez sur des diesels complexes (injecteurs, vannes, diagnostics multi-calculateurs) et avez besoin de tests actifs bidirectionnels → Autel MaxiCOM MK808S.",
+        ],
+      },
+      {
+        heading: "Qualité du français, ergonomie et pièges courants au diagnostic",
+        paragraphs: [
+          "Une traduction approximative de code défaut peut orienter vers la mauvaise pièce. Le klavkarr 210 se distingue nettement sur ce point grâce à un logiciel conçu en français, avec des libellés exploitables et la possibilité d'enregistrer des rapports sur ordinateur. Sur les valises autonomes, la TOPDON AD600S et l'Ancel AD310 misent sur une prise en main immédiate avec boutons physiques, appréciables lorsqu'on travaille avec les mains sales sous le capot.",
+          "Gardez enfin en tête une règle essentielle de mécanique : effacer un code défaut sans corriger sa cause ne répare rien. Pire, sur un véhicule devant passer le contrôle technique, une réinitialisation brutale remet à zéro les moniteurs d'autodiagnostic (I/M Readiness). Il faut alors effectuer plusieurs cycles de conduite avant que les moniteurs ne repassent au vert, faute de quoi le centre de contrôle peut relever une anomalie de préparation OBD.",
+        ],
+      },
+      {
+        heading: "À choisir si / À éviter si : synthèse par modèle",
+        paragraphs: [
+          "Chaque outil de notre comparatif répond à une contrainte précise ; voici comment éviter une erreur de casting :",
+        ],
+        bullets: [
+          "TOPDON AD600S — À choisir si vous voulez couvrir Moteur, Boîte, ABS et Airbag avec 9 réinitialisations et mises à jour gratuites. À éviter si vous avez besoin de tests actifs bidirectionnels ou du codage d'injecteurs.",
+          "klavkarr 210 — À choisir si vous privilégiez zéro abonnement, la lecture moteur en français natif et la polyvalence smartphone + PC/Mac. À éviter si vous cherchez une tablette d'atelier dédiée sans téléphone.",
+          "Autel MaxiCOM MK808S — À choisir si vous faites de la mécanique régulière nécessitant 28+ services et des commandes actives sur écran Android 11. À éviter pour un usage très occasionnel limité à un voyant moteur.",
+          "Ancel AD310 — À choisir si vous voulez un lecteur filaire fiable à laisser dans la boîte à gants sans batterie à recharger. À éviter si vous avez un voyant ABS, Airbag ou un témoin de vidange à réinitialiser.",
         ],
       },
     ],
@@ -116,6 +141,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Non, tant que vous conservez le même véhicule déjà pris en charge. Les mises à jour servent principalement à intégrer les modèles de voitures récemment sortis.",
       },
+      {
+        question: "Une valise OBD2 fonctionne-t-elle sur une voiture hybride ou électrique ?",
+        answer:
+          "Sur une hybride essence, le calculateur moteur thermique reste lisible en OBD2 standard. En revanche, l'accès aux modules haute tension ou aux véhicules 100 % électriques demande des protocoles constructeur spécifiques non couverts par un simple lecteur moteur.",
+      },
     ],
   },
   {
@@ -127,7 +157,7 @@ export const GUIDES: Guide[] = [
     category: "valises-obd2-ecran",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "6 min",
+    readingTime: "8 min",
     image: "/images/autel-maxicom-mk808s.webp",
     imageAlt: "Tablette de diagnostic OBD2 utilisée à côté d'un compartiment moteur ouvert",
     answerFirst:
@@ -164,18 +194,36 @@ export const GUIDES: Guide[] = [
       {
         heading: "Qu'est-ce que la passerelle SGW sur les véhicules Stellantis ?",
         paragraphs: [
-          "La passerelle SGW (Security Gateway) est un module de cybersécurité intégré par les constructeurs sur de nombreux modèles récents (Peugeot, Citroën, DS, Opel, Fiat, Jeep, ainsi que Renault/Dacia sur les dernières générations). Son rôle est d'empêcher toute écriture non authentifiée dans les calculateurs via la prise OBD2.",
-          "En pratique, une voiture dotée d'une passerelle SGW autorise généralement la lecture des codes défauts moteur normalisés, mais bloque les commandes actives, certains effacements de défauts ou les réinitialisations tant que la valise n'est pas authentifiée.",
+          "La passerelle SGW (Security Gateway) est un pare-feu matériel et logiciel intercalé entre la prise diagnostic OBD2 de l'habitacle et les calculateurs du véhicule. Déployée progressivement par le groupe Stellantis (Peugeot, Citroën, DS, Opel, Fiat, Jeep) ainsi que sur les générations récentes Renault/Dacia, elle bloque toute commande d'écriture qui ne présente pas un certificat d'authentification reconnu par les serveurs du constructeur.",
+          "Concrètement, cette barrière de cybersécurité n'empêche pas de brancher une valise standard : la réglementation européenne EOBD garantit que la lecture des codes défauts moteur normalisés et des données temps réel de base reste accessible. En revanche, dès que vous tentez d'effacer certains défauts verrouillés, de lancer un test d'actionneur bidirectionnel ou de réinitialiser un module spécifique sur un millésime protégé, la passerelle refuse silencieusement la commande.",
         ],
       },
       {
-        heading: "Adapter son choix à l'année de sa Peugeot ou Citroën",
+        heading: "Ce qui reste accessible ou non sur une Peugeot / Citroën récente",
         paragraphs: [
-          "Inutile de surpayer une tablette complexe si votre véhicule n'est pas concerné par un verrouillage SGW.",
+          "Avant d'investir dans une valise, distinguez bien les opérations en lecture seule des opérations en écriture. Cette séparation explique pourquoi deux conducteurs ayant la même valise obtiennent parfois des résultats très différents selon l'année de mise en circulation.",
         ],
         bullets: [
-          "Modèles 2001–2018 (208 I, 308 II début de série, C3 II, C4 Picasso…) : la TOPDON AD600S ou le klavkarr 210 couvrent sereinement vos besoins sans abonnement annuel.",
-          "Modèles récents (208 II, 2008 II, 3008/5008 restylés, C4 III…) : pour dépasser la simple lecture de codes moteur et accéder aux services d'atelier, privilégiez une plateforme suivie comme l'Autel MaxiCOM MK808S et vérifiez la couverture exacte de votre année avant intervention.",
+          "Généralement accessible même avec SGW : lecture des codes défauts moteur EOBD (ratés d'allumage PureTech, pression suralimentation, sonde lambda, capteur de pression différentielle BlueHDi) et lecture des valeurs capteurs en direct.",
+          "Souvent bloqué sans authentification SGW : effacement de certains défauts dans les calculateurs annexes, apprentissage d'organes (vanne EGR, boîtier papillon), codage d'injecteurs, purge pilotée et tests actifs bidirectionnels.",
+          "Point d'attention sur les motorisations courantes : sur un 1.2 PureTech ou un 1.5/1.6 BlueHDi, la lecture rapide du code défaut suffit déjà à préparer un devis éclairé avant passage en atelier, mais l'intervention mécanique complète sur un modèle post-2019 exige une plateforme suivie.",
+        ],
+      },
+      {
+        heading: "Adapter son choix à la génération de votre véhicule",
+        paragraphs: [
+          "Inutile de surdimensionner votre budget pour une tablette d'atelier si votre voiture a été conçue avant la généralisation des passerelles SGW. Voici comment arbitrer simplement selon le millésime :",
+        ],
+        bullets: [
+          "Générations 2001 à 2018 (208 I, 308 II phase 1, 2008 I, C3 II, C4 II, C4 Picasso…) : absence de verrouillage SGW strict. La TOPDON AD600S (4 systèmes + 9 réinitialisations + mises à jour gratuites) couvre sereinement les besoins d'entretien courants, tandis que le klavkarr 210 suffit pour un diagnostic moteur 100 % en français sur smartphone ou PC.",
+          "Générations récentes (208 II, 2008 II, 308 III, 3008/5008 restylés, C3 III récentes, C4 III, Opel Corsa F / Mokka B…) : pour aller au-delà de la simple lecture moteur et bénéficier de 28+ services et des tests actifs, orientez-vous vers une tablette suivie comme l'Autel MaxiCOM MK808S en vérifiant au préalable les modalités d'accès passerelle requises pour votre année précise.",
+        ],
+      },
+      {
+        heading: "Vérifications à faire avant de commander votre valise",
+        paragraphs: [
+          "Pour éviter tout blocage imprévu le jour où un voyant s'allume, prenez deux minutes pour contrôler trois informations sur votre carte grise : la date de première mise en circulation, le type de motorisation (essence ou diesel) et le code VIN. Si votre véhicule est de 2019 ou plus récent et que votre objectif inclut des réinitialisations avancées ou du codage, vérifiez si un compte d'accès passerelle constructeur (type AutoAuth selon les marques du groupe) est nécessaire en complément de la tablette.",
+          "À choisir si vous voulez une solution durable sur une PSA d'avant 2018 sans abonnement : TOPDON AD600S (pour ABS/Airbag/vidange) ou klavkarr 210 (pour le moteur en français). À choisir si vous intervenez sur des modèles récents ou plusieurs véhicules de la famille avec besoin de commandes actives : Autel MaxiCOM MK808S.",
         ],
       },
     ],
@@ -209,6 +257,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Pour lire les codes défauts moteur génériques (raté d'allumage, sonde, pression), un lecteur comme l'Ancel AD310 fonctionne. En revanche, il ne permet pas les réinitialisations d'entretien ni les diagnostics ABS/Airbag.",
       },
+      {
+        question: "Existe-t-il des câbles de contournement SGW et sont-ils recommandés ?",
+        answer:
+          "Certains adaptateurs physiques se branchent directement en amont du boîtier SGW en démontant une partie du tableau de bord, mais cette manipulation varie selon les modèles et peut exposer le faisceau. Pour un particulier, l'accès logiciel officiel pris en charge par une tablette reconnue reste nettement plus propre et sécurisé.",
+      },
     ],
   },
   {
@@ -220,7 +273,7 @@ export const GUIDES: Guide[] = [
     category: "valises-obd2-ecran",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "6 min",
+    readingTime: "8 min",
     image: "/images/autel-maxicom-mk808s.webp",
     imageAlt: "Tablette de diagnostic automobile multi-services pour entretien moteur diesel et FAP",
     answerFirst:
@@ -257,15 +310,38 @@ export const GUIDES: Guide[] = [
       {
         heading: "Pourquoi un simple lecteur OBD2 ne suffit pas face au FAP",
         paragraphs: [
-          "Lorsque le voyant FAP ou « défaut système antipollution » apparaît sur un diesel, un petit lecteur de codes moteur permet seulement de lire le numéro de défaut (par exemple un capteur de pression différentielle ou une suie excessive). Il ne peut pas lancer de procédure de maintenance ni tester les actionneurs liés à l'échappement.",
-          "Pour aller plus loin, il faut une valise intégrant des fonctions de service dédiées et, idéalement, des commandes bidirectionnelles permettant de vérifier le bon fonctionnement des vannes et capteurs avant de changer des pièces coûteuses.",
+          "Lorsque le voyant filtre à particules ou le message « défaut système antipollution » apparaît au tableau de bord d'un diesel, un lecteur de codes moteur basique ne fait que la moitié du travail : il relève le numéro d'anomalie générique (souvent lié au capteur de pression différentielle, à une sonde de température d'échappement ou à un taux de suie trop élevé), mais il reste incapable de lancer une procédure de maintenance ou de tester un actionneur.",
+          "Sur un diesel moderne, l'encrassement du FAP est très souvent la conséquence d'un autre problème : trajets urbains trop courts qui interrompent les régénérations passives, bougie de préchauffage ou thermostat défaillant empêchant le moteur d'atteindre sa température de consigne, vanne EGR encrassée ou injecteur déréglé. Disposer d'une valise offrant à la fois des services dédiés et des tests actifs bidirectionnels évite de remplacer des pièces coûteuses à l'aveugle.",
+        ],
+      },
+      {
+        heading: "Les paramètres clés à lire avant toute intervention",
+        paragraphs: [
+          "Avant même d'envisager une régénération forcée, une lecture méthodique des données en temps réel permet de comprendre l'état réel de la ligne d'échappement :",
+        ],
+        bullets: [
+          "Pression différentielle du FAP (au ralenti puis à régime stabilisé) : une pression anormalement élevée confirme une restriction physique, tandis qu'une valeur incohérente ou figée pointe souvent vers le capteur ou ses durites percées.",
+          "Masse de suie calculée vs masse de cendres : la suie se brûle lors d'une régénération, alors que les cendres d'huile s'accumulent définitivement au fil des kilomètres et ne disparaissent pas par combustion.",
+          "Température du liquide de refroidissement et des gaz d'échappement : si le moteur ne monte pas en température (thermostat bloqué ouvert), le calculateur inhibe automatiquement les régénérations sur route.",
+          "Codes défauts annexes (EGR, bougies, débitmètre, additif) : un seul défaut actif sur la gestion moteur suffit souvent à bloquer le lancement d'une régénération automatique.",
         ],
       },
       {
         heading: "Précautions indispensables avant une régénération forcée",
         paragraphs: [
-          "Une régénération forcée à l'arrêt fait monter très fortement la température de la ligne d'échappement. Elle ne doit jamais être lancée dans un garage fermé ou sur un sol inflammable (herbe sèche, feuilles), ni si le niveau d'huile moteur est anormalement élevé ou si un capteur de pression différentielle est déjà hors service.",
-          "La bonne démarche consiste toujours à lire d'abord tous les codes défauts présents, vérifier les paramètres en temps réel (températures, pression différentielle) et réparer la cause racine avant de réinitialiser le système.",
+          "Une régénération forcée à l'arrêt fait grimper la température du filtre à particules à plusieurs centaines de degrés pendant une quinzaine à une trentaine de minutes, avec un régime moteur soutenu commandé par le calculateur. Ne la lancez jamais dans un garage fermé, ni sur un sol inflammable (herbe sèche, feuilles mortes, flaques d'huile), et vérifiez impérativement le niveau d'huile moteur avant de démarrer la procédure.",
+          "En effet, des régénérations avortées à répétition peuvent diluer l'huile moteur avec du gazole imbrûlé, faisant monter le niveau au-dessus du maximum. Dans ce cas, une vidange préalable est indispensable avant toute régénération forcée afin d'éviter un emballement moteur. Enfin, réparez toujours un capteur défectueux avant de réinitialiser le système.",
+        ],
+      },
+      {
+        heading: "Quelle valise choisir selon votre budget et votre niveau en mécanique ?",
+        paragraphs: [
+          "Notre sélection couvre trois niveaux d'équipement complémentaires selon la fréquence de vos interventions diesel :",
+        ],
+        bullets: [
+          "Autel MaxiCOM MK808S (entre 340 € et 420 €) : le choix le plus complet pour un diesel grâce à sa tablette Android 11, ses plus de 28 fonctions de service, le codage d'injecteurs et les tests actifs bidirectionnels permettant de vérifier vannes et ventilateurs.",
+          "TOPDON AD600S (entre 240 € et 300 €) : pertinente si vous voulez avant tout une valise autonome sans abonnement annuel (mises à jour gratuites) couvrant 4 systèmes majeurs et 9 réinitialisations d'entretien courantes.",
+          "TOPDON Topscan Lite (entre 50 € et 80 €) : solution ultra-compacte sur iPhone et Android offrant le diagnostic tous systèmes, 8+ réinitialisations et des commandes actives moteur avec 1 an de mises à jour inclus — idéale pour un besoin ponctuel à petit ticket d'entrée.",
         ],
       },
     ],
@@ -299,6 +375,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Il permet d'identifier le code défaut moteur générique à l'origine du voyant, ce qui donne déjà une piste sérieuse avant de prendre rendez-vous ou d'investir dans une valise multi-services.",
       },
+      {
+        question: "Faut-il vidanger le moteur après une régénération forcée du FAP ?",
+        answer:
+          "De nombreux constructeurs recommandent de contrôler l'état et le niveau de l'huile après une régénération stationnaire, voire d'effectuer une vidange si l'huile a été diluée par plusieurs tentatives avortées précédemment.",
+      },
     ],
   },
   {
@@ -310,7 +391,7 @@ export const GUIDES: Guide[] = [
     category: "boitiers-obd2-bluetooth",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "5 min",
+    readingTime: "7 min",
     image: "/images/topdon-topscan-lite.webp",
     imageAlt: "Adaptateur OBD2 Bluetooth compact posé à côté d'un smartphone",
     answerFirst:
@@ -339,14 +420,32 @@ export const GUIDES: Guide[] = [
       {
         heading: "Pourquoi éviter les dongles génériques sans application dédiée",
         paragraphs: [
-          "Les adaptateurs génériques bon marché vendus sans logiciel propre posent fréquemment des problèmes d'appairage Bluetooth sur iPhone, coupent la connexion en cours de lecture ou obligent à acheter une application tierce séparément. Choisir un boîtier doté de son propre écosystème logiciel évite ces pertes de temps.",
+          "Les adaptateurs OBD2 génériques vendus à très bas prix sans écosystème logiciel propre reposent souvent sur des puces clonées aux performances irrégulières. Sur le terrain, cela se traduit par des refus d'appairage Bluetooth sur iPhone (qui impose des profils Bluetooth basse consommation précis), des déconnexions en pleine lecture de capteurs ou l'obligation d'acheter séparément une application tierce dont les traductions restent approximatives.",
+          "Opter pour un boîtier conçu autour de sa propre application suivie (klavkarr ou TOPDON) élimine ces incompatibilités : l'appairage se fait directement depuis l'application, la base de codes défauts est maintenue et vous savez exactement quelles fonctions sont incluses dès le premier branchement.",
+        ],
+      },
+      {
+        heading: "iPhone (iOS) vs Android : les points techniques à vérifier",
+        paragraphs: [
+          "Longtemps, le diagnostic OBD2 Bluetooth était réservé à Android, obligeant les utilisateurs d'iPhone à passer par des boîtiers Wi-Fi moins pratiques (qui coupaient l'accès Internet mobile pendant l'usage). Aujourd'hui, le Bluetooth moderne (BLE) résout ce problème : le klavkarr 210 comme le TOPDON Topscan Lite fonctionnent nativement sur iPhone et sur Android.",
+          "La différence se joue sur les supports complémentaires : le klavkarr 210 fonctionne également sur ordinateur PC et Mac, ce qui est très appréciable pour analyser tranquillement des courbes de capteurs sur grand écran ou imprimer un rapport propre lors de l'achat d'une voiture d'occasion. Le TOPDON Topscan Lite reste centré sur le smartphone (iOS et Android), avec une approche tout-en-un orientée atelier mobile.",
         ],
       },
       {
         heading: "Choisir selon votre horizon d'utilisation (1 an vs 3+ ans)",
         paragraphs: [
-          "Si vous cherchez un outil que vous garderez cinq ans dans la boîte à gants pour lire sereinement un voyant moteur sans penser à une échéance annuelle, le klavkarr 210 est l'option la plus tranquille.",
-          "Si vous avez besoin dès aujourd'hui d'un diagnostic tous systèmes et de tests actifs sur votre téléphone pour un ticket d'entrée réduit, le TOPDON Topscan Lite offre une densité de fonctions difficile à battre sur la première année.",
+          "Ces deux boîtiers illustrent deux modèles économiques très clairs, qu'il vaut mieux comparer sur la durée réelle de détention de votre véhicule plutôt que sur le seul prix d'achat initial :",
+        ],
+        bullets: [
+          "klavkarr 210 (entre 130 € et 170 €) : licence logicielle complète incluse dès l'achat, zéro abonnement annuel, interface conçue 100 % en français. C'est le choix le plus serein si vous voulez garder votre boîtier cinq ans dans la boîte à gants pour lire et effacer des défauts moteur sans jamais vous soucier d'un renouvellement.",
+          "TOPDON Topscan Lite (entre 50 € et 80 €) : ticket d'entrée plus accessible et profondeur technique nettement supérieure sur la première année (diagnostic tous systèmes, 8+ réinitialisations et tests actifs moteur), avec 1 an de mises à jour inclus puis un renouvellement annuel pour conserver l'ensemble des fonctions avancées.",
+        ],
+      },
+      {
+        heading: "Comment tirer le meilleur d'un boîtier Bluetooth lors d'un achat d'occasion",
+        paragraphs: [
+          "Au-delà de la gestion d'un voyant moteur personnel, un adaptateur OBD2 Bluetooth glissé dans la poche est un allié redoutable lors de la visite d'une voiture d'occasion. En moins de deux minutes (avec l'accord du vendeur), vous pouvez vérifier l'absence de codes défauts en attente (pending codes qui n'ont pas encore allumé le voyant), contrôler si les moniteurs antipollution I/M ont été effacés juste avant votre venue et relever la température réelle du liquide de refroidissement.",
+          "À choisir si vous voulez un outil 100 % français sans abonnement, compatible téléphone et ordinateur : klavkarr 210. À choisir si vous voulez scanner tous les calculateurs et lancer des tests actifs depuis votre smartphone à budget contenu la première année : TOPDON Topscan Lite.",
         ],
       },
     ],
@@ -380,6 +479,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Oui, dès lors que la voiture dispose d'une prise OBD2/EOBD standard (essence ≥ 2001, diesel ≥ 2004 en Europe), la liaison Bluetooth ne dépend pas de l'équipement multimédia de la voiture.",
       },
+      {
+        question: "Faut-il laisser le boîtier OBD2 Bluetooth branché en permanence sur la prise ?",
+        answer:
+          "Il est recommandé de le débrancher après votre session de diagnostic. Certaines prises OBD2 restent alimentées contact coupé, ce qui peut à la longue consommer un léger courant de veille sur une batterie déjà affaiblie.",
+      },
     ],
   },
   {
@@ -391,7 +495,7 @@ export const GUIDES: Guide[] = [
     category: "valises-obd2-ecran",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "5 min",
+    readingTime: "7 min",
     image: "/images/ancel-ad310.webp",
     imageAlt: "Lecteur OBD2 filaire autonome à écran posé sur un établi d'atelier",
     answerFirst:
@@ -439,16 +543,40 @@ export const GUIDES: Guide[] = [
     ],
     sections: [
       {
-        heading: "Ce que change l'usage réel au garage",
+        heading: "Ce que change l'usage réel au garage et sur le bord de la route",
         paragraphs: [
-          "Quand on intervient sous le capot ou sur des freins avec les mains grasses, manipuler son smartphone personnel est rarement agréable. Une valise autonome à coque caoutchoutée et boutons physiques comme la TOPDON AD600S ou l'Ancel AD310 supporte bien mieux un environnement d'atelier.",
-          "À l'inverse, si vous faites surtout du diagnostic ponctuel depuis le siège conducteur et appréciez d'avoir un outil quasi invisible dans la boîte à gants, le boîtier Bluetooth tire parti de l'écran haute définition de votre téléphone.",
+          "Sur le papier, un boîtier OBD2 Bluetooth et une valise autonome avec écran lisent les mêmes données numériques sur le bus de la voiture. Dans la réalité du garage, leur ergonomie n'a pourtant rien à voir. Quand vous intervenez sur des étriers de frein, une batterie ou un capteur sous le capot avec les mains grasses, sortir son smartphone personnel, le déverrouiller et naviguer sur un écran tactile brillant devient vite pénible.",
+          "Une valise autonome munie d'une coque renforcée et de touches physiques comme la TOPDON AD600S ou l'Ancel AD310 supporte nettement mieux un environnement mécanique. À l'inverse, si vous réalisez surtout des contrôles ponctuels depuis le siège conducteur ou souhaitez un outil discret qui tient dans la paume de la main, un boîtier Bluetooth exploite le grand écran haute définition et la rapidité de votre téléphone.",
         ],
       },
       {
-        heading: "Fiabilité sur la durée (5 ans et plus)",
+        heading: "Temps de mise en route, alimentation et dépendance logicielle",
         paragraphs: [
-          "Un lecteur filaire autonome ne dépend ni des mises à jour iOS/Android ni de la pérennité d'une boutique d'applications. En contrepartie, une solution Bluetooth comme le klavkarr 210 permet d'exporter facilement des rapports ou de consulter des explications détaillées en français sur PC ou Mac.",
+          "Un autre critère rarement anticipé concerne la disponibilité immédiate le jour d'une panne imprévue, parfois dans un parking souterrain sans réseau mobile :",
+        ],
+        bullets: [
+          "Lecteur filaire compact (Ancel AD310) : alimenté directement par la prise 12 V de la voiture, zéro batterie à charger, zéro compte, zéro connexion Internet. Branchez et lisez en dix secondes.",
+          "Valise autonome avancée (TOPDON AD600S, Autel MK808S) : fonctionne en local au garage sans dépendre d'un smartphone ni des changements de version iOS/Android. La connexion Wi-Fi ne sert que ponctuellement pour les mises à jour.",
+          "Boîtier Bluetooth smartphone (klavkarr 210, TOPDON Topscan Lite) : ultra-léger, facile à transférer d'une voiture à l'autre et très pratique pour sauvegarder des captures ou rapports, mais tributaire de la batterie du téléphone et de l'application mobile.",
+        ],
+      },
+      {
+        heading: "Fiabilité et coût global sur 5 ans",
+        paragraphs: [
+          "Si vous raisonnez sur cinq ans d'utilisation, regardez deux facteurs en parallèle : l'absence d'abonnement obligatoire et la pérennité du support. Une valise autonome sans abonnement comme la TOPDON AD600S (mises à jour gratuites) ou l'Ancel AD310 reste utilisable tant que le matériel fonctionne, sans dépendre d'une boutique d'applications mobile.",
+          "Côté Bluetooth, le klavkarr 210 compense très bien la dépendance au smartphone en offrant une licence définitive sans abonnement et une compatibilité PC/Mac très utile pour archiver vos diagnostics. Le TOPDON Topscan Lite vise plutôt ceux qui veulent un maximum de fonctions (tous systèmes + tests actifs) pour un petit budget la première année, en acceptant le principe du renouvellement annuel par la suite.",
+        ],
+      },
+      {
+        heading: "Comment trancher rapidement selon votre situation",
+        paragraphs: [
+          "Pour décider sans hésiter, identifiez le scénario qui vous ressemble le plus :",
+        ],
+        bullets: [
+          "Vous bricolez vous-même (vidange, freins, capteurs ABS/Airbag) et voulez un outil robuste indépendant du téléphone → TOPDON AD600S.",
+          "Vous voulez juste un boîtier de secours fiable à moins de 45 € dans la boîte à gants pour lire un voyant moteur → Ancel AD310.",
+          "Vous préférez lire vos codes défauts moteur en français clair sur iPhone, Android ou ordinateur sans aucun abonnement → klavkarr 210.",
+          "Vous voulez le format poche le plus riche techniquement (tous systèmes + tests actifs) sur smartphone → TOPDON Topscan Lite.",
         ],
       },
     ],
@@ -482,6 +610,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Les petits lecteurs filaires s'alimentent directement sur la prise OBD2. Les tablettes plus grandes comme l'Autel MK808S disposent d'une batterie interne rechargeable.",
       },
+      {
+        question: "Un boîtier Bluetooth fonctionne-t-il dans un parking souterrain sans réseau 4G/5G ?",
+        answer:
+          "La liaison entre la voiture et le téléphone passe en Bluetooth local et ne nécessite pas Internet. Cependant, certaines applications demandent une connexion ponctuelle pour s'authentifier ou télécharger une base véhicule lors de la première utilisation : mieux vaut toujours lancer l'application une fois chez soi avant de descendre au garage.",
+      },
     ],
   },
   {
@@ -493,7 +626,7 @@ export const GUIDES: Guide[] = [
     category: "boitiers-obd2-bluetooth",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "5 min",
+    readingTime: "7 min",
     image: "/images/klavkarr-210.webp",
     imageAlt: "Boîtier de diagnostic OBD2 Bluetooth sur une console de voiture à côté d'un smartphone",
     answerFirst:
@@ -522,18 +655,36 @@ export const GUIDES: Guide[] = [
       {
         heading: "Deux philosophies opposées sur le budget à 3 ans",
         paragraphs: [
-          "C'est le point qui surprend le plus les acheteurs : à l'achat, le TOPDON Topscan Lite demande un budget inférieur au klavkarr 210. Pourtant, comme le Topscan Lite inclut 1 an de mises à jour gratuites puis repose sur un renouvellement annuel pour garder l'ensemble de ses fonctionnalités avancées, l'écart se resserre nettement dès la deuxième ou troisième année.",
-          "Avec le klavkarr 210, la licence logicielle complète est payée une seule fois à l'achat, sans abonnement à renouveler.",
+          "C'est le point qui surprend le plus souvent les automobilistes qui comparent ces deux adaptateurs Bluetooth : au moment de l'achat, le TOPDON Topscan Lite demande un budget indicatif nettement inférieur (entre 50 € et 80 €) à celui du klavkarr 210 (entre 130 € et 170 €). Mais cette différence initiale cache deux modèles économiques radicalement différents.",
+          "Le TOPDON Topscan Lite inclut 1 an de mises à jour gratuites puis s'appuie sur un renouvellement annuel pour conserver l'accès complet à ses fonctions avancées. À l'inverse, le klavkarr 210 inclut dès le premier jour sa licence logicielle complète, sans aucun abonnement à renouveler. Si vous comptez conserver votre boîtier trois à cinq ans, l'écart de coût global se resserre fortement, voire s'inverse.",
         ],
       },
       {
-        heading: "Verdict selon votre profil d'automobiliste",
+        heading: "Étendue du diagnostic : moteur 100 % français vs tous systèmes & tests actifs",
         paragraphs: [
-          "Le choix devient très simple si vous répondez à cette seule question : avez-vous besoin des tests actifs et du diagnostic tous systèmes, ou voulez-vous avant tout un outil simple, fiable et sans frais récurrents ?",
+          "Au-delà de la licence, les deux appareils ne ciblent pas exactement le même périmètre technique dans la voiture. Voici ce qui les distingue concrètement une fois branchés sur la prise OBD2 :",
         ],
         bullets: [
-          "Choisissez le klavkarr 210 si vous voulez zéro abonnement, une interface pensée 100 % en français et la possibilité d'utiliser aussi un PC ou un Mac.",
-          "Choisissez le TOPDON Topscan Lite si vous cherchez un format ultra-compact capable de lancer des commandes actives moteur et 8+ réinitialisations sur smartphone à petit ticket d'entrée.",
+          "klavkarr 210 : centré sur le diagnostic moteur OBD2/EOBD (essence et diesel), avec une interface et des explications conçues nativement en français. Son gros atout complémentaire est la compatibilité multi-supports : iPhone, Android, mais aussi PC et Mac pour analyser les données sur grand écran.",
+          "TOPDON Topscan Lite : bien plus agressif sur les fonctionnalités d'atelier dans un boîtier de poche. Il propose un diagnostic tous systèmes (au-delà du seul moteur), plus de 8 fonctions de réinitialisation et des tests actifs (commandes directes vers certains composants moteur), le tout piloté sur iPhone et Android.",
+        ],
+      },
+      {
+        heading: "Qualité logicielle et confort de lecture des codes défauts",
+        paragraphs: [
+          "Pour un automobiliste qui ouvre un logiciel de diagnostic deux ou trois fois par an, la clarté des intitulés compte autant que le nombre de menus. Le klavkarr 210 a été pensé dès l'origine pour le public francophone : les intitulés de défauts, l'aide à la compréhension des codes et l'export sur ordinateur évitent de devoir traduire des termes mécaniques anglais approximatifs.",
+          "Le TOPDON Topscan Lite s'adresse davantage à un profil à l'aise avec une application riche en sous-menus techniques. Ses 8+ fonctions de maintenance et ses commandes actives apportent une vraie valeur ajoutée dès qu'on dépasse la simple lecture du voyant moteur, mais demandent un peu plus de rigueur pour ne pas lancer une procédure inadaptée.",
+        ],
+      },
+      {
+        heading: "Verdict : lequel choisir selon votre profil d'automobiliste ?",
+        paragraphs: [
+          "L'arbitrage devient évident dès que vous hiérarchisez vos deux priorités entre absence d'abonnement et profondeur technique :",
+        ],
+        bullets: [
+          "Choisissez le klavkarr 210 si vous refusez tout abonnement annuel, voulez une interface 100 % en français et appréciez de pouvoir brancher le boîtier sur PC ou Mac en plus du téléphone.",
+          "Choisissez le TOPDON Topscan Lite si vous voulez un format ultra-compact capable de scanner tous les systèmes, effectuer 8+ réinitialisations et lancer des tests actifs sur smartphone à budget d'entrée serré.",
+          "Si vous voulez à la fois zéro abonnement ET l'accès aux 4 systèmes majeurs (Moteur, Boîte, ABS, Airbag) + 9 resets, oubliez le format dongle et passez sur la valise autonome TOPDON AD600S.",
         ],
       },
     ],
@@ -567,6 +718,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Dans ce cas, passez sur une valise autonome avec écran comme la TOPDON AD600S (4 systèmes, 9 réinitialisations et mises à jour gratuites).",
       },
+      {
+        question: "Peut-on utiliser ces deux boîtiers sur plusieurs voitures de marques différentes ?",
+        answer:
+          "Oui, le klavkarr 210 comme le TOPDON Topscan Lite sont des outils multimarques compatibles avec la norme OBD2/EOBD, ce qui permet de diagnostiquer sans limite les différents véhicules d'un même foyer.",
+      },
     ],
   },
   {
@@ -578,7 +734,7 @@ export const GUIDES: Guide[] = [
     category: "boosters-batterie",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "6 min",
+    readingTime: "8 min",
     image: "/images/noco-boost-gb70.webp",
     imageAlt: "Booster de batterie haute puissance 12V avec pinces renforcées dans un garage",
     answerFirst:
@@ -619,14 +775,37 @@ export const GUIDES: Guide[] = [
       {
         heading: "Pourquoi un moteur diesel exige plus de puissance au démarrage",
         paragraphs: [
-          "Un bloc diesel possède un taux de compression nettement plus élevé qu'un moteur essence, auquel s'ajoutent les bougies de préchauffage et une huile moteur plus visqueuse lorsque le thermomètre passe sous zéro. C'est pourquoi un booster correctement dimensionné pour une citadine essence peut se révéler trop juste sur un 2.0 ou 3.0 diesel un matin de gel.",
-          "Regardez toujours la cylindrée diesel officiellement indiquée par le constructeur et conservez une marge confortable si votre voiture couche dehors.",
+          "Un bloc diesel fonctionne par auto-inflammation sous forte pression : son taux de compression est nettement plus élevé que celui d'un moteur essence équivalent. En hiver, lorsque le thermomètre descend sous zéro, deux contraintes s'ajoutent simultanément : les bougies de préchauffage tirent un fort courant dès la mise du contact, et l'huile moteur refroidie oppose une résistance mécanique bien plus importante au démarreur.",
+          "Au même moment, le froid réduit temporairement la capacité chimique de la batterie 12 V de la voiture. C'est pour cette raison qu'un booster tout juste suffisant pour une petite essence en été peut caler sur un 2.0 ou 3.0 diesel un matin de gel. Regardez toujours la cylindrée diesel officiellement annoncée par le fabricant et gardez une marge de sécurité si votre véhicule dort dehors.",
         ],
       },
       {
-        heading: "Sécurité de branchement et réflexes à adopter",
+        heading: "Lire les ampères de crête sans se faire piéger par le marketing",
         paragraphs: [
-          "Les boosters modernes comme les NOCO GB40 et GB70 intègrent la protection UltraSafe (anti-étincelles et anti-inversion de polarité), ce qui sécurise fortement la manipulation dans l'obscurité. Pensez à stocker votre booster chargé au moins à 75 % et, si possible, à ne pas le laisser subir des gels extrêmes prolongés sans contrôle régulier.",
+          "Comparer deux boosters uniquement sur le chiffre d'ampères affiché en gros sur la boîte est une erreur fréquente. D'une marque à l'autre, la méthode de mesure du courant de crête varie fortement, alors que la capacité réelle à lancer un gros diesel dépend autant de la qualité des cellules lithium, de la section des câbles et de la tenue de la tension sous charge.",
+        ],
+        bullets: [
+          "NOCO Boost GB40 (1000 A, diesel jusqu'à 3,0 L, essence jusqu'à 6,0 L) : format compact très facile à loger dans la boîte à gants, annoncé jusqu'à 20 démarrages par charge, idéal pour une berline ou un SUV diesel courant jusqu'à 2.0–3.0 L.",
+          "NOCO Boost GB70 (2000 A, diesel jusqu'à 6,0 L, essence jusqu'à 8,0 L) : réserve de courant nettement supérieure avec pinces HD renforcées, lampe LED 400 lumens et mode manuel conçu pour les batteries totalement à plat — la référence pour gros diesel, utilitaire ou hivers rigoureux.",
+          "GOOLOO A5 (4000 A annoncés, diesel jusqu'à 10 L + compresseur 160 PSI + USB-C 45 W) : formule 2-en-1 polyvalente qui évite de multiplier les boîtiers dans le coffre tout en servant de batterie externe rapide.",
+        ],
+      },
+      {
+        heading: "Sécurité de branchement, batteries à plat et réflexes d'hiver",
+        paragraphs: [
+          "Brancher des pinces dans le noir, sous la pluie ou par -5 °C expose au risque d'inversion de polarité ou d'étincelle près de la batterie. Les boosters équipés de protections intégrées (comme la technologie UltraSafe des NOCO GB40 et GB70) coupent l'alimentation tant que le branchement n'est pas correct, ce qui sécurise fortement la manipulation sur les véhicules modernes bardés de calculateurs.",
+          "Attention au cas particulier de la batterie tombée à zéro volt (phares oubliés plusieurs jours) : la plupart des protections automatiques ne détectent pas la tension et refusent d'envoyer le courant par sécurité. Un modèle doté d'un mode de forçage manuel dédié (comme le NOCO GB70) permet alors de relancer le démarrage en vérifiant soigneusement le + et le – avant activation. Enfin, contrôlez la charge de votre booster tous les deux à trois mois (visez au moins 75 %) et évitez de le laisser subir des gels extrêmes prolongés sans suivi.",
+        ],
+      },
+      {
+        heading: "À choisir si / À éviter si : quel booster mettre dans votre coffre ?",
+        paragraphs: [
+          "Le bon choix dépend de la cylindrée de votre moteur diesel et de l'encombrement accepté :",
+        ],
+        bullets: [
+          "NOCO Boost GB70 — À choisir si vous roulez en gros diesel (2.5 L à 6.0 L), utilitaire, camping-car ou stationnez dehors en zone froide. À éviter si vous cherchez un format ultra-léger de boîte à gants.",
+          "NOCO Boost GB40 — À choisir pour un diesel courant jusqu'à 3,0 L ou une essence familiale avec un encombrement minimal et la sécurité UltraSafe. À éviter pour un gros 4x4 ou utilitaire lourd.",
+          "GOOLOO A5 — À choisir si vous voulez réunir booster de démarrage et gonfleur de pneus 160 PSI dans un seul équipement de coffre. À éviter si vous préférez séparer la batterie du gonfleur de votre réserve de démarrage d'urgence.",
         ],
       },
     ],
@@ -660,6 +839,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Oui, comptez au moins 20 à 30 minutes de conduite fluide pour permettre à l'alternateur de recharger partiellement la batterie, puis effectuez une charge complète avec un chargeur secteur si elle est affaiblie.",
       },
+      {
+        question: "Où brancher la pince noire si la batterie est dans le coffre ou difficile d'accès ?",
+        answer:
+          "Consultez le manuel du véhicule : la plupart des voitures ayant la batterie dans le coffre ou sous un siège disposent de bornes de reprise dédiées sous le capot (une borne positive sous capuchon rouge et une masse métallique prévue pour la pince noire).",
+      },
     ],
   },
   {
@@ -671,7 +855,7 @@ export const GUIDES: Guide[] = [
     category: "chargeurs-batterie",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "5 min",
+    readingTime: "7 min",
     image: "/images/ctek-mxs-5-0.webp",
     imageAlt: "Chargeur intelligent de batterie 12V connecté sur établi d'atelier",
     answerFirst:
@@ -700,14 +884,35 @@ export const GUIDES: Guide[] = [
       {
         heading: "5 A contre 10 A : qu'est-ce que cela change en pratique ?",
         paragraphs: [
-          "Pour une recharge nocturne ou un maintien de charge tout l'hiver sur une citadine ou une moto, les 5 A du CTEK MXS 5.0 suffisent amplement et ménagent la batterie en douceur.",
-          "En revanche, si vous entretenez un gros SUV diesel, un utilitaire, un camping-car ou un bateau équipé de batteries de forte capacité, les 10 A du NOCO GENIUS10 réduisent nettement le temps nécessaire pour retrouver 100 % de charge.",
+          "L'intensité de charge maximale (5 A sur le CTEK MXS 5.0 contre 10 A sur le NOCO GENIUS10) détermine directement la vitesse à laquelle vous récupérez une batterie fortement déchargée. Sur une batterie automobile standard de 60 à 75 Ah tombée à moitié vide, un chargeur 5 A demande une nuit tranquille pour boucler le cycle complet, ce qui convient parfaitement à un entretien préventif ou à une recharge de week-end tout en ménageant les plaques.",
+          "En revanche, si vous entretenez un gros SUV diesel, un utilitaire, un camping-car ou un bateau équipé d'une batterie de 90 à 120 Ah (voire un parc de batteries auxiliaires), les 10 A du NOCO GENIUS10 divisent sensiblement le temps d'immobilisation au garage et apportent plus de souplesse quand il faut remettre la voiture en route rapidement.",
         ],
       },
       {
-        heading: "Compatibilité AGM, EFB et Lithium (LiFePO4)",
+        heading: "Compatibilité AGM, EFB, 6 V et Lithium (LiFePO4)",
         paragraphs: [
-          "Les deux appareils gèrent les batteries AGM des véhicules Start-Stop et intègrent une compensation selon la température ambiante. Le NOCO GENIUS10 prend l'avantage sur la polyvalence multi-parc grâce à ses modes 6 V, EFB et Lithium LiFePO4, ainsi que sa capacité annoncée à réveiller une batterie tombée très bas dès 1 V.",
+          "Les voitures récentes équipées du système Start-Stop utilisent des batteries AGM ou EFB dont la tension de fin de charge diffère légèrement d'une batterie plomb-acide ouverte classique. Utiliser un vieux chargeur non régulé risque de surchauffer l'électrolyte et de raccourcir la durée de vie de la batterie.",
+        ],
+        bullets: [
+          "CTEK MXS 5.0 : dédié au 12 V (voiture et moto) sur chimies plomb et AGM, avec mode Recond dédié au reconditionnement des batteries profondément déchargées et compensation automatique selon la température ambiante.",
+          "NOCO GENIUS10 : prend l'avantage sur la polyvalence multi-véhicules grâce à sa compatibilité 6 V et 12 V, ses profils plomb (AGM, EFB, Gel) et Lithium LiFePO4, son capteur thermique intégré et sa capacité annoncée à lancer une récupération dès 1 V sur une batterie presque morte.",
+        ],
+      },
+      {
+        heading: "Pourquoi un mainteneur de charge prolonge la vie d'une batterie",
+        paragraphs: [
+          "Une batterie 12 V qui reste stationnée plusieurs semaines sous 12,4 V subit un phénomène de sulfatation progressive : des cristaux de sulfate de plomb se figent sur les plaques et réduisent définitivement sa capacité de démarrage, en particulier dès les premiers froids. Un chargeur intelligent en mode maintien (floating / impulsion) surveille en permanence la tension sans jamais surcharger la batterie.",
+          "Si votre voiture ne roule que sur de courts trajets urbains (moins de 15 minutes), l'alternateur n'a souvent pas le temps de compenser l'énergie consommée par le démarreur, le dégivrage et l'électronique. Brancher un CTEK MXS 5.0 ou un NOCO GENIUS10 une nuit par mois suffit généralement à éviter la panne sèche hivernale.",
+        ],
+      },
+      {
+        heading: "Comment trancher entre CTEK MXS 5.0 et NOCO GENIUS10 ?",
+        paragraphs: [
+          "Les deux modèles sont des références fiables dans leur catégorie ; votre décision se résume au type de véhicules présents dans votre garage :",
+        ],
+        bullets: [
+          "Choisissez le CTEK MXS 5.0 (entre 65 € et 100 €) si vous entretenez une voiture 12 V (plomb ou AGM) et éventuellement une moto, et que vous voulez un appareil simple, éprouvé avec mode Recond à budget maîtrisé.",
+          "Choisissez le NOCO GENIUS10 (entre 95 € et 125 €) si vous voulez une charge deux fois plus rapide (10 A), possédez des batteries de forte capacité, des véhicules 6 V (anciens) ou des batteries Lithium LiFePO4 (moto légère, cellule camping-car).",
         ],
       },
     ],
@@ -741,6 +946,11 @@ export const GUIDES: Guide[] = [
         answer:
           "Oui, la fiche constructeur confirme la compatibilité moto, scooter, tondeuse, voiture, bateau et camping-car.",
       },
+      {
+        question: "Peut-on charger une batterie sans la débrancher de la voiture ?",
+        answer:
+          "Oui, les chargeurs intelligents modernes comme le CTEK MXS 5.0 et le NOCO GENIUS10 sont protégés contre les inversions de polarité et les pics de tension. Sur les véhicules équipés d'un capteur de gestion de batterie (BMS) sur la borne négative, branchez de préférence la pince noire sur un point de masse du châssis plutôt que directement sur la borne négative de la batterie.",
+      },
     ],
   },
   {
@@ -752,7 +962,7 @@ export const GUIDES: Guide[] = [
     category: "compresseurs-testeurs",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
-    readingTime: "5 min",
+    readingTime: "7 min",
     image: "/images/xiaomi-air-compressor-2.webp",
     imageAlt: "Gonfleur de pneus sans fil compact posé à côté d'une jante automobile",
     answerFirst:
@@ -793,14 +1003,38 @@ export const GUIDES: Guide[] = [
       {
         heading: "Pourquoi un gonfleur sans fil change l'entretien des pneus",
         paragraphs: [
-          "Les constructeurs automobiles recommandent toujours de contrôler la pression des pneus à froid une fois par mois et avant chaque trajet autoroutier. En pratique, les gonfleurs de stations-service sont souvent payants, éloignés (pneus déjà chauds) ou hors service.",
-          "Un compresseur portable 150 PSI à arrêt automatique permet de régler au dixième de bar près ses quatre roues en quelques minutes devant chez soi, puis de servir aussi aux vélos, motos ou trottinettes.",
+          "Les constructeurs automobiles recommandent tous de contrôler la pression des pneumatiques à froid une fois par mois ainsi qu'avant chaque départ sur autoroute. Dans les faits, beaucoup de conducteurs repoussent ce contrôle parce que les bornes de stations-service sont souvent payantes, en panne ou situées à plusieurs kilomètres — ce qui fausse la mesure puisque les pneus ont déjà chauffé.",
+          "Un pneu sous-gonflé s'échauffe davantage, augmente la consommation de carburant, allonge les distances de freinage sur chaussée humide et use prématurément les épaulements. Avec un compresseur portable sans fil 150 PSI à arrêt automatique gardé dans le coffre, vous vérifiez et ajustez vos quatre roues au dixième de bar près en quelques minutes devant chez vous, avant même de démarrer.",
         ],
       },
       {
-        heading: "Xiaomi Air Compressor 2 vs AstroAI : comment trancher ?",
+        heading: "Les 4 critères techniques qui différencient un bon gonfleur portable",
         paragraphs: [
-          "Les deux montent à 150 PSI et s'arrêtent automatiquement à la valeur programmée. Le Xiaomi se distingue par sa finition monobloc (tuyau replié dans le corps de l'appareil) et ses 6 modes préréglés très rapides à utiliser. L'AstroAI séduit par son budget plus doux et son écran TrueGauge qui affiche en grand la consigne et la mesure en simultané.",
+          "Tous les mini-compresseurs 150 PSI ne se valent pas à l'usage quotidien. Voici les points concrets à regarder avant de choisir :",
+        ],
+        bullets: [
+          "Précision du manomètre numérique et arrêt automatique : indispensable pour programmer la consigne (par exemple 2,3 bar ou 2,5 bar) et laisser l'appareil couper net sans sur-gonfler.",
+          "Ergonomie du flexible et de l'embout : un raccord rapide ou un tuyau intégré dans le boîtier évite de perdre de l'air au dévissage et se range sans s'emmêler.",
+          "Modes préréglés et polyvalence des valves : pouvoir basculer instantanément entre voiture, moto, vélo (avec adaptateur Presta) et ballon fait gagner un temps précieux pour toute la famille.",
+          "Autonomie réelle vs encombrement : un petit gonfleur autonome est pensé pour les appoints réguliers (passer de 2,0 à 2,4 bar sur 4 pneus) et les dépannages ponctuels, pas pour regonfler en série des pneus de gros utilitaire complètement à plat.",
+        ],
+      },
+      {
+        heading: "Xiaomi Air Compressor 2 vs AstroAI vs GOOLOO A5 : comment trancher ?",
+        paragraphs: [
+          "Les trois modèles de notre sélection répondent chacun à une priorité claire dans le coffre :",
+        ],
+        bullets: [
+          "Xiaomi Portable Electric Air Compressor 2 (entre 35 € et 55 €) : le plus abouti ergonomiquement grâce à son châssis monobloc où le flexible se replie directement dans le corps, ses 6 modes préréglés et son moteur annoncé 25 % plus rapide que la génération précédente.",
+          "AstroAI sans fil (moins de 35 €) : l'option la plus accessible pour disposer d'un gonfleur 150 PSI à arrêt automatique, avec un écran TrueGauge très lisible qui affiche simultanément la pression cible et la pression mesurée, livré avec sa pochette de rangement.",
+          "GOOLOO A5 (entre 100 € et 140 €) : si vous n'avez pas encore de booster de batterie et voulez tout regrouper dans un seul boîtier de coffre, il combine un compresseur 160 PSI et un booster de démarrage 4000 A annoncés avec charge USB-C 45 W.",
+        ],
+      },
+      {
+        heading: "Bonnes pratiques pour une mesure fiable et une batterie durable",
+        paragraphs: [
+          "Mesurez toujours vos pneus à froid (véhicule stationné depuis au moins deux heures ou ayant parcouru moins de trois kilomètres à faible allure). Si vous devez absolument ajuster après un long trajet sur autoroute, les manufacturiers indiquent généralement d'ajouter environ 0,3 bar à la consigne à froid sans jamais dégonfler un pneu chaud.",
+          "Enfin, comme tout appareil à batterie lithium stocké dans un coffre, pensez à recharger votre gonfleur portable deux à trois fois par an (notamment avant l'hiver et avant les grands départs d'été) et laissez le compresseur refroidir quelques minutes entre deux gonflages prolongés pour préserver son piston.",
         ],
       },
     ],
@@ -833,6 +1067,11 @@ export const GUIDES: Guide[] = [
         question: "Est-ce bruyant dans un garage ou un parking ?",
         answer:
           "Comme tout mini-compresseur à piston, l'appareil reste audible pendant le gonflage, mais un simple appoint de pression sur une roue ne dure généralement que quelques dizaines de secondes.",
+      },
+      {
+        question: "Quelle est la différence entre PSI et bar sur l'écran du gonfleur ?",
+        answer:
+          "Le bar est l'unité utilisée sur les étiquettes des voitures en Europe (1 bar équivaut à environ 14,5 PSI, donc 2,4 bar correspondent à environ 35 PSI). Le Xiaomi Air Compressor 2 et l'AstroAI permettent tous deux d'afficher directement la pression en bar pour éviter toute conversion.",
       },
     ],
   },
