@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
   tagline: "Comparatifs techniques de diagnostic auto OBD2 et entretien batterie",
   domain: normalizedDomain,
   productionDomain: "https://verifmoteur.com",
-  email: "contact@verifmoteur.com",
+  email: "contact.nacoaching@gmail.com",
   locale: "fr_FR",
   language: "fr",
   publishedYear: 2026,
