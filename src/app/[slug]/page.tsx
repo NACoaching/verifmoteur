@@ -26,9 +26,15 @@ export async function generateMetadata({
   if (!product) return {};
 
   const canonical = `${SITE_CONFIG.domain}/${product.slug}`;
+  const rawDesc = `${product.summary} Budget : ${product.budgetRange}.`;
+  const description =
+    rawDesc.length <= 158
+      ? rawDesc
+      : `${product.summary.slice(0, Math.max(80, 155 - product.budgetRange.length - 12)).replace(/\s+\S*$/, "")}… (${product.budgetRange}).`;
+
   return {
-    title: `${product.shortName} : avis technique et fiche complète`,
-    description: `${product.summary} Budget indicatif : ${product.budgetRange}.`,
+    title: `${product.shortName} : avis technique`,
+    description,
     alternates: { canonical },
     openGraph: {
       url: canonical,

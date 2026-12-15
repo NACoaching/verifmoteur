@@ -151,7 +151,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "valise-diagnostic-peugeot-citroen-stellantis-sgw",
     title: "Valise diagnostic Peugeot, Citroën & Stellantis : comprendre le blocage SGW",
-    metaTitle: "Valise diagnostic Peugeot Citroën & Stellantis SGW (2026)",
+    metaTitle: "Valise OBD2 Peugeot, Citroën & Stellantis SGW",
     metaDescription:
       "Comment choisir une valise OBD2 compatible Peugeot, Citroën, DS et Opel face à la passerelle SGW : lecture moteur vs fonctions avancées.",
     category: "valises-obd2-ecran",
@@ -267,7 +267,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "valise-diagnostic-regeneration-fap",
     title: "Valise diagnostic pour régénération FAP et défaut antipollution (2026)",
-    metaTitle: "Valise diagnostic régénération FAP forcée : comparatif 2026",
+    metaTitle: "Valise diagnostic régénération FAP forcée 2026",
     metaDescription:
       "Quelle valise OBD2 choisir pour diagnostiquer un voyant antipollution, suivre l'encrassement du FAP et accéder aux services diesel.",
     category: "valises-obd2-ecran",
@@ -385,7 +385,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "meilleur-boitier-obd2-bluetooth-smartphone",
     title: "Meilleur boîtier OBD2 Bluetooth pour smartphone iPhone & Android (2026)",
-    metaTitle: "Meilleur boîtier OBD2 Bluetooth iPhone & Android (2026)",
+    metaTitle: "Meilleur boîtier OBD2 Bluetooth (2026)",
     metaDescription:
       "Comparatif des meilleurs adaptateurs OBD2 Bluetooth sur téléphone : klavkarr 210 sans abonnement contre TOPDON Topscan Lite multi-systèmes.",
     category: "boitiers-obd2-bluetooth",
@@ -489,7 +489,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "valise-obd2-bluetooth-vs-ecran-autonome",
     title: "Valise OBD2 Bluetooth vs écran autonome : lequel choisir ?",
-    metaTitle: "Valise OBD2 Bluetooth vs écran autonome : le vrai choix",
+    metaTitle: "OBD2 Bluetooth vs écran autonome : lequel ?",
     metaDescription:
       "Boîtier OBD2 sur smartphone ou valise autonome avec écran : comparaison de la fiabilité, du coût sur 3 ans et de l'ergonomie au garage.",
     category: "valises-obd2-ecran",
@@ -620,7 +620,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "klavkarr-210-vs-topdon-topscan-lite",
     title: "klavkarr 210 vs TOPDON Topscan Lite : sans abonnement ou fonctions avancées ?",
-    metaTitle: "klavkarr 210 vs TOPDON Topscan Lite : comparatif 2026",
+    metaTitle: "klavkarr 210 vs TOPDON Topscan Lite (2026)",
     metaDescription:
       "Duel technique klavkarr 210 contre TOPDON Topscan Lite : licence définitive sans abonnement vs diagnostic tous systèmes avec 1 an inclus.",
     category: "boitiers-obd2-bluetooth",
@@ -728,7 +728,7 @@ export const GUIDES: Guide[] = [
   {
     slug: "meilleur-booster-batterie-voiture-diesel",
     title: "Meilleur booster de batterie pour voiture diesel en hiver (2026)",
-    metaTitle: "Meilleur booster batterie voiture diesel & hiver (2026)",
+    metaTitle: "Meilleur booster batterie voiture diesel (2026)",
     metaDescription:
       "Comparatif des meilleurs boosters de démarrage 12V pour moteur diesel : NOCO Boost GB70, NOCO GB40 et GOOLOO A5 2-en-1 avec compresseur.",
     category: "boosters-batterie",

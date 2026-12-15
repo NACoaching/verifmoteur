@@ -5,7 +5,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "valises-obd2-ecran",
     name: "Valises OBD2 autonomes avec écran",
     shortTitle: "Valises OBD2 écran",
-    metaTitle: "Valises OBD2 avec écran : comparatif technique 2026",
+    metaTitle: "Valises OBD2 avec écran : comparatif 2026",
     metaDescription:
       "Comparatif des valises de diagnostic OBD2 autonomes en français : lecture moteur, ABS, Airbag, resets et compatibilité véhicules récents.",
     heroIntro:
@@ -82,7 +82,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "boitiers-obd2-bluetooth",
     name: "Boîtiers OBD2 Bluetooth pour smartphone",
     shortTitle: "Boîtiers OBD2 Bluetooth",
-    metaTitle: "Boîtiers OBD2 Bluetooth iPhone & Android : comparatif 2026",
+    metaTitle: "Boîtiers OBD2 Bluetooth iOS & Android 2026",
     metaDescription:
       "Comparatif des lecteurs OBD2 Bluetooth pour smartphone : licence sans abonnement ou scanner multi-systèmes compact.",
     heroIntro:
@@ -150,7 +150,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "boosters-batterie",
     name: "Boosters de batterie voiture (démarreurs portables)",
     shortTitle: "Boosters de batterie",
-    metaTitle: "Boosters de batterie voiture essence & diesel : comparatif 2026",
+    metaTitle: "Boosters batterie essence & diesel : comparatif",
     metaDescription:
       "Comparatif des boosters de démarrage 12V pour voiture essence et diesel : ampérage, cylindrée supportée et sécurité anti-étincelles.",
     heroIntro:
@@ -219,7 +219,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "chargeurs-batterie",
     name: "Chargeurs & mainteneurs de batterie voiture",
     shortTitle: "Chargeurs batterie",
-    metaTitle: "Chargeurs mainteneurs de batterie AGM & Start-Stop 2026",
+    metaTitle: "Chargeurs batterie AGM & Start-Stop (2026)",
     metaDescription:
       "Comparatif des chargeurs intelligents et mainteneurs de charge 12V pour voiture, moto et batteries AGM / Start-Stop.",
     heroIntro:
@@ -283,7 +283,7 @@ export const CATEGORIES: CategoryInfo[] = [
     slug: "compresseurs-testeurs",
     name: "Compresseurs de pneus portables sans fil",
     shortTitle: "Compresseurs sans fil",
-    metaTitle: "Compresseurs pneu portables sans fil 150 PSI : comparatif 2026",
+    metaTitle: "Compresseurs pneu sans fil 150 PSI : comparatif",
     metaDescription:
       "Comparatif des gonfleurs de pneus sans fil sur batterie avec arrêt automatique et écran numérique pour voiture, moto et vélo.",
     heroIntro:
