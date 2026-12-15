@@ -53,24 +53,34 @@ export default async function ProductPage({
     (p) => p.slug !== product.slug
   );
 
-  const productJsonLd = {
+  const articleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    brand: {
-      "@type": "Brand",
-      name: product.brand,
-    },
-    image: `${SITE_CONFIG.domain}${product.image}`,
+    "@type": "Article",
+    headline: `${product.shortName} : avis technique et fiche complète`,
     description: product.summary,
-    url: `${SITE_CONFIG.domain}/${product.slug}`,
+    image: `${SITE_CONFIG.domain}${product.image}`,
+    datePublished: product.publishedAt,
+    dateModified: product.updatedAt,
+    author: {
+      "@type": "Person",
+      name: SITE_CONFIG.author.name,
+    },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_CONFIG.name,
+      logo: {
+        "@type": "ImageObject",
+        url: `${SITE_CONFIG.domain}${SITE_CONFIG.ogImage}`,
+      },
+    },
+    mainEntityOfPage: `${SITE_CONFIG.domain}/${product.slug}`,
   };
 
   return (
     <div className="space-y-10 pb-16 md:pb-0">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
       />
 
       <Breadcrumbs
