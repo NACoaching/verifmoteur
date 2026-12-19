@@ -22,12 +22,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/a-propos`, lastModified: lastMod, changeFrequency: "monthly", priority: 0.4 },
     { url: `${baseUrl}/contact`, lastModified: lastMod, changeFrequency: "yearly", priority: 0.3 },
     {
-      url: `${baseUrl}/mentions-legales`,
-      lastModified: lastMod,
-      changeFrequency: "yearly",
-      priority: 0.2,
-    },
-    {
       url: `${baseUrl}/politique-confidentialite`,
       lastModified: lastMod,
       changeFrequency: "yearly",
