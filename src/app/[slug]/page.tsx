@@ -12,6 +12,10 @@ import { FaqSection } from "@/components/FaqSection";
 import { ProductCard } from "@/components/ProductCard";
 import { StickyProductBar } from "@/components/StickyProductBar";
 
+// Fiches produits qui génèrent déjà du trafic organique et des clics vérifiés :
+// conservées en index,follow ; les autres fiches fines restent en noindex,follow.
+const INDEXED_PRODUCT_SLUGS = new Set<string>(["ctek-mxs-5-0"]);
+
 export function generateStaticParams() {
   return PRODUCTS.map((p) => ({ slug: p.slug }));
 }
@@ -36,7 +40,9 @@ export async function generateMetadata({
     title: `${product.shortName} : avis technique`,
     description,
     alternates: { canonical },
-    robots: { index: false, follow: true },
+    robots: INDEXED_PRODUCT_SLUGS.has(product.slug)
+      ? { index: true, follow: true }
+      : { index: false, follow: true },
     openGraph: {
       url: canonical,
       title: `${product.shortName} : fiche technique & avis | ${SITE_CONFIG.name}`,

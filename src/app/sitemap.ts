@@ -2,8 +2,11 @@ import type { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/config/site";
 import { CATEGORIES } from "@/data/categories";
 import { GUIDES } from "@/data/guides";
+import { PRODUCTS } from "@/data/products";
 
 export const dynamic = "force-static";
+
+const INDEXED_PRODUCT_SLUGS = new Set<string>(["ctek-mxs-5-0"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.domain;
@@ -42,8 +45,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  // Les 12 fiches produits unitaires restent accessibles pour l'UX (noindex, follow)
-  // mais sont volontairement exclues du sitemap.xml pour concentrer le budget de crawl
-  // sur les guides piliers, les rayons et le sélecteur OBD2.
-  return [...staticRoutes, ...categoryRoutes, ...guideRoutes];
+  const indexedProductRoutes: MetadataRoute.Sitemap = PRODUCTS.filter((p) =>
+    INDEXED_PRODUCT_SLUGS.has(p.slug)
+  ).map((p) => ({
+    url: `${baseUrl}/${p.slug}`,
+    lastModified: p.updatedAt,
+    changeFrequency: "monthly",
+    priority: 0.8,
+  }));
+
+  // Seules les fiches produits qui génèrent déjà des clics organiques (ex. ctek-mxs-5-0)
+  // restent indexées et présentes dans sitemap.xml ; les 11 autres restent en noindex, follow.
+  return [...staticRoutes, ...categoryRoutes, ...guideRoutes, ...indexedProductRoutes];
 }
