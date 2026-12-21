@@ -55,7 +55,12 @@ export default function AboutPage() {
         <p className="text-sm leading-relaxed text-zinc-700">
           Nous n&apos;attribuons aucune note chiffrée arbitraire et nous n&apos;inventons aucun
           essai en laboratoire fictif : notre rôle est de clarifier les fiches techniques et de
-          signaler les limites réelles de chaque appareil avant achat.
+          signaler les limites réelles de chaque appareil avant achat. Pour structurer nos
+          tableaux comparatifs, relire nos guides et vérifier la cohérence des données techniques,
+          l&apos;éditeur s&apos;appuie ponctuellement sur des <strong>outils d&apos;assistance
+          éditoriale et d&apos;IA</strong>. Chaque dossier est relu, contrôlé et publié sous la
+          responsabilité de <strong>Nolwen Albanesi – Entrepreneur Individuel (EI)</strong> (SIRET{" "}
+          <strong>991 351 032 00024</strong>, 63500 Orbeil, France).
         </p>
       </section>
 
@@ -65,9 +70,15 @@ export default function AboutPage() {
           {SITE_CONFIG.affiliateDisclosure} Ce modèle nous permet de financer le site sans
           publicité intrusive et sans coût supplémentaire pour le lecteur.
         </p>
-        <p className="text-sm">
+        <p className="flex flex-wrap gap-4 text-sm">
           <Link href="/selecteur-valise-obd2" className="font-semibold text-amber-700 underline">
             Accéder au sélecteur de valise OBD2
+          </Link>
+          <Link href="/contact" className="font-semibold text-zinc-700 underline">
+            Contacter l&apos;éditeur
+          </Link>
+          <Link href="/mentions-legales" className="font-semibold text-zinc-700 underline">
+            Mentions légales &amp; RGPD
           </Link>
         </p>
       </section>

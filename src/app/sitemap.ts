@@ -1,7 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/config/site";
 import { CATEGORIES } from "@/data/categories";
-import { PRODUCTS } from "@/data/products";
 import { GUIDES } from "@/data/guides";
 
 export const dynamic = "force-static";
@@ -19,8 +18,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     { url: `${baseUrl}/guides`, lastModified: lastMod, changeFrequency: "weekly", priority: 0.85 },
-    { url: `${baseUrl}/a-propos`, lastModified: lastMod, changeFrequency: "monthly", priority: 0.4 },
-    { url: `${baseUrl}/contact`, lastModified: lastMod, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${baseUrl}/a-propos`, lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.4 },
+    { url: `${baseUrl}/contact`, lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.3 },
     {
       url: `${baseUrl}/politique-confidentialite`,
       lastModified: lastMod,
@@ -43,12 +42,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  const productRoutes: MetadataRoute.Sitemap = PRODUCTS.map((product) => ({
-    url: `${baseUrl}/${product.slug}`,
-    lastModified: product.updatedAt,
-    changeFrequency: "monthly",
-    priority: 0.8,
-  }));
-
-  return [...staticRoutes, ...categoryRoutes, ...guideRoutes, ...productRoutes];
+  // Les 12 fiches produits unitaires restent accessibles pour l'UX (noindex, follow)
+  // mais sont volontairement exclues du sitemap.xml pour concentrer le budget de crawl
+  // sur les guides piliers, les rayons et le sélecteur OBD2.
+  return [...staticRoutes, ...categoryRoutes, ...guideRoutes];
 }

@@ -36,6 +36,7 @@ export async function generateMetadata({
     title: `${product.shortName} : avis technique`,
     description,
     alternates: { canonical },
+    robots: { index: false, follow: true },
     openGraph: {
       url: canonical,
       title: `${product.shortName} : fiche technique & avis | ${SITE_CONFIG.name}`,
