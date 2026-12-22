@@ -52,6 +52,10 @@ export default async function GuideDetailPage({
     .map((pSlug) => getProductBySlug(pSlug))
     .filter((p): p is NonNullable<typeof p> => Boolean(p));
 
+  const isNonCommercial =
+    Boolean(guide.isInformational) ||
+    (featuredProducts.length === 0 && guide.comparisonRows.length === 0);
+
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -112,7 +116,7 @@ export default async function GuideDetailPage({
 
         <div className="rounded-xl border-l-4 border-amber-600 bg-white p-5 shadow-xs">
           <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
-            Réponse directe
+            {guide.answerFirstLabel || "Réponse directe"}
           </p>
           <p className="mt-2 text-sm leading-relaxed text-zinc-800 sm:text-base">
             {guide.answerFirst}
@@ -120,67 +124,118 @@ export default async function GuideDetailPage({
         </div>
       </header>
 
-      <AffiliateDisclaimer />
+      {!isNonCommercial && <AffiliateDisclaimer />}
 
-      <section aria-label="Tableau comparatif synthétique">
-        <h2 className="font-display text-2xl font-bold text-zinc-900">
-          Tableau comparatif synthétique
-        </h2>
-        <div className="mt-4 overflow-x-auto rounded-xl border border-zinc-200 bg-white">
-          <table className="w-full border-collapse text-left text-sm">
-            <thead>
-              <tr className="border-b border-zinc-200 bg-zinc-900 text-xs uppercase tracking-wider text-white">
-                <th className="px-4 py-3">Modèle</th>
-                <th className="px-4 py-3">{guide.tableHeaders[0]}</th>
-                <th className="px-4 py-3">{guide.tableHeaders[1]}</th>
-                <th className="px-4 py-3">{guide.tableHeaders[2]}</th>
-                <th className="px-4 py-3">Budget indicatif</th>
-                <th className="px-4 py-3">Accès</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-zinc-200">
-              {guide.comparisonRows.map((row) => {
-                const prod = getProductBySlug(row.productSlug);
-                if (!prod) return null;
-                return (
-                  <tr key={row.productSlug} className="hover:bg-zinc-50">
-                    <td className="px-4 py-3.5">
-                      <Link
-                        href={`/${prod.slug}`}
-                        className="font-semibold text-zinc-900 hover:text-amber-700"
+      {!isNonCommercial && guide.comparisonRows.length > 0 && (
+        <section aria-label="Tableau comparatif synthétique">
+          <h2 className="font-display text-2xl font-bold text-zinc-900">
+            Tableau comparatif synthétique
+          </h2>
+          <div className="mt-4 overflow-x-auto rounded-xl border border-zinc-200 bg-white">
+            <table className="w-full border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-zinc-200 bg-zinc-900 text-xs uppercase tracking-wider text-white">
+                  <th className="px-4 py-3">Modèle</th>
+                  <th className="px-4 py-3">{guide.tableHeaders[0]}</th>
+                  <th className="px-4 py-3">{guide.tableHeaders[1]}</th>
+                  <th className="px-4 py-3">{guide.tableHeaders[2]}</th>
+                  <th className="px-4 py-3">Budget indicatif</th>
+                  <th className="px-4 py-3">Accès</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-200">
+                {guide.comparisonRows.map((row) => {
+                  const prod = getProductBySlug(row.productSlug);
+                  if (!prod) return null;
+                  return (
+                    <tr key={row.productSlug} className="hover:bg-zinc-50">
+                      <td className="px-4 py-3.5">
+                        <Link
+                          href={`/${prod.slug}`}
+                          className="font-semibold text-zinc-900 hover:text-amber-700"
+                        >
+                          {prod.shortName}
+                        </Link>
+                        <p className="text-xs text-amber-700">{row.role}</p>
+                      </td>
+                      <td className="px-4 py-3.5 text-zinc-700">{row.criterion1}</td>
+                      <td className="px-4 py-3.5 text-zinc-700">{row.criterion2}</td>
+                      <td className="px-4 py-3.5 text-zinc-700">{row.criterion3}</td>
+                      <td className="px-4 py-3.5 font-medium text-zinc-900">{row.budgetRange}</td>
+                      <td className="px-4 py-3.5">
+                        <AmazonButton href={prod.amazonUrl} label="Amazon.fr" size="sm" />
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs text-zinc-500">
+            {SITE_CONFIG.budgetDisclaimer}. {SITE_CONFIG.availabilityNotice}.
+          </p>
+        </section>
+      )}
+
+      {!isNonCommercial && featuredProducts.length > 0 && (
+        <section>
+          <h2 className="font-display text-2xl font-bold text-zinc-900">
+            Les modèles retenus en détail
+          </h2>
+          <div className="mt-5 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {featuredProducts.map((product) => (
+              <ProductCard key={product.slug} product={product} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      {guide.referenceTable && (
+        <section aria-label={guide.referenceTable.heading}>
+          <h2 className="font-display text-2xl font-bold text-zinc-900">
+            {guide.referenceTable.heading}
+          </h2>
+          {guide.referenceTable.intro && (
+            <p className="mt-2 text-sm leading-relaxed text-zinc-600 sm:text-base">
+              {guide.referenceTable.intro}
+            </p>
+          )}
+          <div className="guide-table-scroll mt-4 overflow-x-auto rounded-xl border border-zinc-200 bg-white">
+            <table className="w-full min-w-[680px] border-collapse text-left text-sm">
+              <thead>
+                <tr className="border-b border-zinc-200 bg-zinc-900 text-xs uppercase tracking-wider text-white">
+                  {guide.referenceTable.headers.map((header) => (
+                    <th key={header} className="px-4 py-3">
+                      {header}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-zinc-200">
+                {guide.referenceTable.rows.map((row) => (
+                  <tr key={row[0]} className="hover:bg-zinc-50">
+                    {row.map((cell, idx) => (
+                      <td
+                        key={`${row[0]}-${idx}`}
+                        className={
+                          idx === 0
+                            ? "whitespace-nowrap px-4 py-3.5 font-mono font-bold text-amber-700"
+                            : "px-4 py-3.5 text-zinc-700"
+                        }
                       >
-                        {prod.shortName}
-                      </Link>
-                      <p className="text-xs text-amber-700">{row.role}</p>
-                    </td>
-                    <td className="px-4 py-3.5 text-zinc-700">{row.criterion1}</td>
-                    <td className="px-4 py-3.5 text-zinc-700">{row.criterion2}</td>
-                    <td className="px-4 py-3.5 text-zinc-700">{row.criterion3}</td>
-                    <td className="px-4 py-3.5 font-medium text-zinc-900">{row.budgetRange}</td>
-                    <td className="px-4 py-3.5">
-                      <AmazonButton href={prod.amazonUrl} label="Amazon.fr" size="sm" />
-                    </td>
+                        {cell}
+                      </td>
+                    ))}
                   </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-        <p className="mt-2 text-xs text-zinc-500">
-          {SITE_CONFIG.budgetDisclaimer}. {SITE_CONFIG.availabilityNotice}.
-        </p>
-      </section>
-
-      <section>
-        <h2 className="font-display text-2xl font-bold text-zinc-900">
-          Les modèles retenus en détail
-        </h2>
-        <div className="mt-5 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {featuredProducts.map((product) => (
-            <ProductCard key={product.slug} product={product} />
-          ))}
-        </div>
-      </section>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {guide.referenceTable.note && (
+            <p className="mt-2 text-xs text-zinc-500">{guide.referenceTable.note}</p>
+          )}
+        </section>
+      )}
 
       <section className="space-y-8 rounded-2xl border border-zinc-200 bg-white p-6 sm:p-8">
         {guide.sections.map((section) => (
@@ -213,14 +268,29 @@ export default async function GuideDetailPage({
           <ClipboardCheck className="mt-0.5 h-5 w-5 shrink-0 text-amber-600" aria-hidden="true" />
           <div>
             <h2 className="font-display text-lg font-bold text-zinc-900">
-              Comment nous sélectionnons nos équipements
+              {isNonCommercial
+                ? "Méthodologie éditoriale et limites du diagnostic OBD2"
+                : "Comment nous sélectionnons nos équipements"}
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-zinc-600">
-              Les sélections de {SITE_CONFIG.name} sont établies par {SITE_CONFIG.author.name} à
-              partir des spécifications constructeurs vérifiables (calculateurs pris en charge,
-              politique d&apos;abonnement, compatibilité véhicules, ampérage et cylindrée
-              annoncés). Aucun classement n&apos;est sponsorisé par une marque. Dernière
-              vérification éditoriale : {guide.updatedAt}.
+              {isNonCommercial ? (
+                <>
+                  Ce dossier pratique est rédigé et vérifié par {SITE_CONFIG.author.name} à partir
+                  des spécifications publiques de la norme OBD2 / EOBD (ISO 15031-6 et SAE J2012)
+                  et de la réglementation française du contrôle technique. Il ne contient aucun
+                  lien affilié ni recommandation sponsorisée. Un code défaut reste un point de
+                  départ d&apos;analyse et ne remplace pas un contrôle mécanique en atelier en cas
+                  de doute sur la sécurité. Dernière vérification éditoriale : {guide.updatedAt}.
+                </>
+              ) : (
+                <>
+                  Les sélections de {SITE_CONFIG.name} sont établies par {SITE_CONFIG.author.name} à
+                  partir des spécifications constructeurs vérifiables (calculateurs pris en charge,
+                  politique d&apos;abonnement, compatibilité véhicules, ampérage et cylindrée
+                  annoncés). Aucun classement n&apos;est sponsorisé par une marque. Dernière
+                  vérification éditoriale : {guide.updatedAt}.
+                </>
+              )}
             </p>
           </div>
         </div>

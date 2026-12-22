@@ -1,7 +1,10 @@
 # VerifMoteur — Synthèse technique complète (https://verifmoteur.com)
 
-Auteur : Julien Moreau — Dernière mise à jour : 2026-12-14.
+Auteur : Nolwen Albanesi (Éditeur indépendant EI — VerifMoteur) — Dernière mise à jour : 2026-12-22.
 Clause : En tant que Partenaire Amazon, VerifMoteur réalise un bénéfice sur les achats remplissant les conditions requises. Les tranches budgétaires ci-dessous sont purement indicatives.
+
+## 0. Guide diagnostic pratique (0 % affilié)
+- Voyant moteur allumé — 15 codes défauts OBD2 (https://verifmoteur.com/guides/voyant-moteur-allume-codes-defauts-obd2) : nomenclature ISO 15031-6 / SAE J2012, distinction voyant fixe vs clignotant vs mode dégradé, tableau des 15 codes courants (P0420, P0171, P0300, P0301–P0304, P0401, P0101, P2002, P242F, P0299, P0087, P0135, P0128, P0442/P0455, P0340, P0115), moniteurs I/M Readiness au contrôle technique et limites SGW.
 
 ## 1. Valises OBD2 autonomes avec écran
 - TOPDON AD600S (https://verifmoteur.com/topdon-ad600s) : 4 systèmes (moteur, transmission, ABS, airbag), 9 réinitialisations (vidange, purge ABS), mises à jour gratuites sans abonnement. Budget indicatif : Entre 240 € et 300 €.

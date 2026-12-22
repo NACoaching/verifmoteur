@@ -78,21 +78,32 @@ export interface GuideComparisonRow {
   budgetRange: string;
 }
 
+export interface GuideReferenceTable {
+  heading: string;
+  intro?: string;
+  headers: string[];
+  rows: string[][];
+  note?: string;
+}
+
 export interface Guide {
   slug: string;
   title: string;
   metaTitle: string;
   metaDescription: string;
   category: CategorySlug;
+  isInformational?: boolean;
   publishedAt: string;
   updatedAt: string;
   readingTime: string;
   image: string;
   imageAlt: string;
+  answerFirstLabel?: string;
   answerFirst: string;
   tableHeaders: [string, string, string];
   comparisonRows: GuideComparisonRow[];
   featuredProductSlugs: string[];
+  referenceTable?: GuideReferenceTable;
   sections: GuideSection[];
   internalLinks: { href: string; anchor: string }[];
   faq: FaqItem[];

@@ -2,12 +2,13 @@
 
 > Comparatifs techniques indépendants de valises de diagnostic OBD2 en français, boîtiers Bluetooth sans abonnement, boosters de batterie diesel, chargeurs mainteneurs AGM/Start-Stop et compresseurs de pneus portables sans fil.
 
-Auteur : Julien Moreau (Rédacteur technique — Diagnostic auto OBD2 & équipement de garage).
-Dernière mise à jour : 2026-12-14.
+Auteur : Nolwen Albanesi (Éditeur indépendant EI — VerifMoteur, SIRET 991 351 032 00024).
+Dernière mise à jour : 2026-12-22.
 Note : En tant que Partenaire Amazon, VerifMoteur réalise un bénéfice sur les achats remplissant les conditions requises. Les tranches budgétaires sont indicatives.
 
-## Outil interactif
+## Outil interactif & guide diagnostic (0 % affilié)
 - [Sélecteur de valise OBD2 par véhicule](https://verifmoteur.com/selecteur-valise-obd2) : sélection 100 % navigateur selon la marque, l'année (alerte passerelle SGW), le besoin et le format.
+- [Voyant moteur allumé : décrypter les 15 codes défauts OBD2 les plus fréquents](https://verifmoteur.com/guides/voyant-moteur-allume-codes-defauts-obd2) : guide pratique 100 % informatif (P0420, P0171, P0300, P0401, P2002, P242F, P0299, contrôle technique I/M Readiness et SGW).
 
 ## Rayons principaux
 - [Valises OBD2 autonomes avec écran](https://verifmoteur.com/categorie/valises-obd2-ecran)

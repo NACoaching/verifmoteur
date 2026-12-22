@@ -32,14 +32,14 @@ export default function GuidesIndexPage() {
 
       <header className="max-w-3xl">
         <p className="text-xs font-bold uppercase tracking-wider text-amber-700">
-          Bibliothèque éditoriale — {GUIDES.length} guides comparatifs
+          Bibliothèque éditoriale — {GUIDES.length} guides techniques
         </p>
         <h1 className="mt-2 font-display text-3xl font-bold text-zinc-900 sm:text-4xl">
-          Guides d&apos;achat et duels techniques auto
+          Guides diagnostic, comparatifs et duels techniques auto
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-zinc-600 sm:text-base">
-          Chaque guide répond directement à une question d&apos;achat précise avec tableau
-          comparatif vérifié, vigilance sur les abonnements et compatibilité véhicules.
+          Guides pratiques de dépannage OBD2 et dossiers comparatifs vérifiés : codes défauts,
+          vigilance sur les abonnements et compatibilité véhicules.
         </p>
       </header>
 

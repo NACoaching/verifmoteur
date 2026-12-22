@@ -15,6 +15,7 @@ url,page_type,phase,intent,primary_keyword,bofu_format,notes
 /guides/meilleur-booster-batterie-voiture-diesel,guide,V1,COMMERCIAL,meilleur booster batterie voiture diesel,Meilleur X pour public précis,Page stratégique #4 (urgence hivernale et grosses cylindrées)
 /guides/chargeur-mainteneur-batterie-ctek-vs-noco,guide,V1,COMMERCIAL,chargeur batterie voiture ctek mxs 5 vs noco genius10,X vs Y,Duel CTEK MXS 5.0 vs NOCO GENIUS10 pour batterie AGM et Start-Stop
 /guides/meilleur-compresseur-pneu-portable-sans-fil,guide,V1,COMMERCIAL,meilleur compresseur pneu portable sans fil,Meilleur X sous budget,Comparatif gonfleurs autonomes Xiaomi 2 vs AstroAI 150 PSI
+/guides/voyant-moteur-allume-codes-defauts-obd2,guide,V1,INFORMATIONAL,voyant moteur allume codes defauts obd2,Guide diagnostic 0% affilie,1er guide diagnostic 0% affilie (15 codes OBD2 + CT I/M Readiness + SGW)
 /topdon-ad600s,product,V1,TRANSACTIONAL,topdon ad600s avis technique,Avis technique / Fiche complète X,TOPDON Valise Diagnostic Auto AD600S 4 systèmes et 9 réinitialisations
 /autel-maxicom-mk808s,product,V1,TRANSACTIONAL,autel maxicom mk808s avis technique,Avis technique / Fiche complète X,Autel MaxiCOM MK808S Valise Diagnostic Auto bidirectionnelle 28+ services
 /ancel-ad310,product,V1,TRANSACTIONAL,ancel ad310 avis technique,Avis technique / Fiche complète X,Ancel AD310 Valise Diagnostic Auto multimarque OBD2 en français
@@ -27,7 +28,7 @@ url,page_type,phase,intent,primary_keyword,bofu_format,notes
 /noco-genius10,product,V1,TRANSACTIONAL,noco genius10 10a avis technique,Avis technique / Fiche complète X,NOCO GENIUS10 10A 6V/12V Chargeur Batterie Voiture et Mainteneur de Charge
 /xiaomi-air-compressor-2,product,V1,TRANSACTIONAL,xiaomi portable electric air compressor 2 avis,Avis technique / Fiche complète X,Xiaomi Portable Electric Air Compressor 2 gonfleur pneus Voiture 150 PSI
 /astroai-compresseur-sans-fil,product,V1,TRANSACTIONAL,astroai gonfleur pneus sans fil 150 psi avis,Avis technique / Fiche complète X,AstroAI Gonfleur Pneus Voiture Sans Fil Compresseur à Air Portatif 150 PSI
-/a-propos,static,V1,INFORMATIONAL,a propos verifmoteur methodologie,Institutionnel,Présentation Julien Moreau et méthodologie d'analyse technique
+/a-propos,static,V1,INFORMATIONAL,a propos verifmoteur methodologie,Institutionnel,Présentation éditeur EI (Nolwen Albanesi) et méthodologie d'analyse technique
 /contact,static,V1,INFORMATIONAL,contact verifmoteur,Institutionnel,Page contact
 /mentions-legales,static,V1,INFORMATIONAL,mentions legales verifmoteur,Institutionnel,Mentions légales + mention Partenaire Amazon obligatoire
 /politique-confidentialite,static,V1,INFORMATIONAL,politique confidentialite verifmoteur,Institutionnel,Politique de confidentialité et cookies

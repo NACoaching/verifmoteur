@@ -205,7 +205,8 @@ export default function HomePage() {
               className="group flex flex-col rounded-xl border border-zinc-200 bg-zinc-50/70 p-4 transition-colors hover:border-amber-400 hover:bg-white"
             >
               <p className="text-[11px] font-semibold uppercase tracking-wider text-amber-700">
-                Guide comparatif · {guide.readingTime}
+                {guide.isInformational ? "Guide diagnostic" : "Guide comparatif"} ·{" "}
+                {guide.readingTime}
               </p>
               <p className="mt-1.5 font-display text-base font-bold leading-snug text-zinc-900 group-hover:text-amber-700">
                 {guide.title}

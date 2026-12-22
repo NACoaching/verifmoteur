@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
   locale: "fr_FR",
   language: "fr",
   publishedYear: 2026,
-  lastGlobalUpdate: "2026-12-21",
+  lastGlobalUpdate: "2026-12-22",
   amazonTag: "verifmoteur-21",
   gscVerificationId: "",
   author: {

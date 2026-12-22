@@ -99,6 +99,12 @@ export default function ObdSelectorPage() {
             Voir tous les boîtiers OBD2 sur smartphone
           </Link>
           <Link
+            href="/guides/voyant-moteur-allume-codes-defauts-obd2"
+            className="rounded-lg border border-zinc-200 p-4 text-sm font-semibold text-zinc-900 hover:border-amber-400 hover:text-amber-700"
+          >
+            Décrypter les 15 codes défauts OBD2 d&apos;un voyant moteur allumé
+          </Link>
+          <Link
             href="/guides/meilleur-booster-batterie-voiture-diesel"
             className="rounded-lg border border-zinc-200 p-4 text-sm font-semibold text-zinc-900 hover:border-amber-400 hover:text-amber-700"
           >

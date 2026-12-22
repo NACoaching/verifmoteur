@@ -208,6 +208,7 @@ const strategicPages = [
   "/guides/meilleur-booster-batterie-voiture-diesel",
   "/guides/chargeur-mainteneur-batterie-ctek-vs-noco",
   "/guides/meilleur-compresseur-pneu-portable-sans-fil",
+  "/guides/voyant-moteur-allume-codes-defauts-obd2",
 ];
 
 for (const page of strategicPages) {

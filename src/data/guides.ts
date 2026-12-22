@@ -121,6 +121,10 @@ export const GUIDES: Guide[] = [
         anchor: "voir notre duel détaillé de valises OBD2",
       },
       {
+        href: "/guides/voyant-moteur-allume-codes-defauts-obd2",
+        anchor: "décrypter les 15 codes défauts OBD2 d'un voyant moteur allumé",
+      },
+      {
         href: "/categorie/valises-obd2-ecran",
         anchor: "voir tous les modèles de valises autonomes comparés",
       },
@@ -355,6 +359,10 @@ export const GUIDES: Guide[] = [
         anchor: "comparer nos valises OBD2 sans abonnement",
       },
       {
+        href: "/guides/voyant-moteur-allume-codes-defauts-obd2",
+        anchor: "consulter la liste des 15 codes défauts OBD2 (dont P2002 et P242F)",
+      },
+      {
         href: "/selecteur-valise-obd2",
         anchor: "lancer le sélecteur OBD2 selon votre motorisation",
       },
@@ -457,6 +465,10 @@ export const GUIDES: Guide[] = [
       {
         href: "/guides/valise-obd2-bluetooth-vs-ecran-autonome",
         anchor: "comparer boîtier Bluetooth et valise avec écran autonome",
+      },
+      {
+        href: "/guides/voyant-moteur-allume-codes-defauts-obd2",
+        anchor: "comprendre la signification des codes défauts OBD2 avant intervention",
       },
       {
         href: "/categorie/boitiers-obd2-bluetooth",
@@ -1072,6 +1084,244 @@ export const GUIDES: Guide[] = [
         question: "Quelle est la différence entre PSI et bar sur l'écran du gonfleur ?",
         answer:
           "Le bar est l'unité utilisée sur les étiquettes des voitures en Europe (1 bar équivaut à environ 14,5 PSI, donc 2,4 bar correspondent à environ 35 PSI). Le Xiaomi Air Compressor 2 et l'AstroAI permettent tous deux d'afficher directement la pression en bar pour éviter toute conversion.",
+      },
+    ],
+  },
+  {
+    slug: "voyant-moteur-allume-codes-defauts-obd2",
+    title: "Voyant moteur allumé : décrypter les 15 codes défauts OBD2 les plus fréquents",
+    metaTitle: "Voyant moteur allumé : 15 codes défauts OBD2",
+    metaDescription:
+      "Voyant moteur fixe ou clignotant ? Décryptez les 15 codes défauts OBD2 courants (P0420, P0300, P0171, P0401, P2002), leur gravité et les bons réflexes.",
+    category: "valises-obd2-ecran",
+    isInformational: true,
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readingTime: "8 min",
+    image: "/images/hero-atelier.webp",
+    imageAlt:
+      "Équipement de diagnostic automobile OBD2 prêt à lire les codes défauts d'un voyant moteur allumé",
+    answerFirstLabel: "Diagnostic immédiat : fixe, clignotant ou mode dégradé",
+    answerFirst:
+      "Un voyant moteur orange fixe sans perte de puissance signale un défaut enregistré par le calculateur (norme ISO 15031-6 / EOBD) : vous pouvez généralement rejoindre votre domicile ou un garage à allure modérée, mais le véhicule sera recalé au contrôle technique tant que la panne n'est pas réparée. En revanche, un voyant moteur qui clignote indique des ratés de combustion actifs (codes P0300 à P0304) pouvant détruire le catalyseur en quelques kilomètres : arrêtez-vous rapidement en sécurité.",
+    tableHeaders: ["Système", "Gravité", "Action"],
+    comparisonRows: [],
+    featuredProductSlugs: [],
+    referenceTable: {
+      heading: "Tableau de référence des 15 codes défauts OBD2 les plus fréquents",
+      intro:
+        "Ces 15 codes génériques EOBD couvrent la majorité des allumages du voyant moteur sur les véhicules essence (depuis 2001) et diesel (depuis 2004) circulant en France.",
+      headers: [
+        "Code OBD2",
+        "Intitulé normalisé EOBD",
+        "Cause terrain n°1",
+        "Peut-on rouler ?",
+        "Contrôle technique",
+      ],
+      rows: [
+        [
+          "P0420",
+          "Efficacité catalyseur inférieure au seuil (Banc 1)",
+          "Catalyseur vieillissant, sonde lambda aval ou fuite d'échappement",
+          "Oui à court terme (pas de danger mécanique immédiat)",
+          "Défaillance majeure (contre-visite)",
+        ],
+        [
+          "P0171",
+          "Mélange air/carburant trop pauvre (Banc 1)",
+          "Prise d'air sur durite d'admission, débitmètre sale ou pression carburant faible",
+          "Avec prudence : risque de chauffe moteur à charge élevée",
+          "Défaillance majeure",
+        ],
+        [
+          "P0300",
+          "Ratés de combustion aléatoires ou multiples",
+          "Bobines, bougies, prise d'air majeure ou défaut d'alimentation",
+          "Non si le voyant clignote (risque de destruction du catalyseur)",
+          "Défaillance majeure",
+        ],
+        [
+          "P0301–P0304",
+          "Ratés de combustion sur un cylindre précis (1 à 4)",
+          "Bougie usée, bobine crayon HS ou injecteur grippé sur le cylindre cité",
+          "Non si voyant clignotant ou fortes vibrations",
+          "Défaillance majeure",
+        ],
+        [
+          "P0401",
+          "Débit de recirculation des gaz EGR insuffisant",
+          "Vanne EGR ou conduit encrassé par la calamine (diesel trajets courts)",
+          "Oui jusqu'au garage, parfois avec mode dégradé",
+          "Défaillance majeure",
+        ],
+        [
+          "P0101",
+          "Plage/rendement circuit débitmètre d'air (MAF)",
+          "Filament du débitmètre encrassé, filtre à air colmaté ou durite fendue",
+          "Oui à allure modérée (surconsommation possible)",
+          "Défaillance majeure",
+        ],
+        [
+          "P2002",
+          "Efficacité filtre à particules (FAP) sous le seuil",
+          "FAP saturé en suie, capteur de pression différentielle ou durites fissurées",
+          "Trajets courts déconseillés : diagnostic rapide requis",
+          "Défaillance majeure",
+        ],
+        [
+          "P242F",
+          "Colmatage FAP par accumulation de cendres",
+          "Seuil de cendres incombustibles atteint (kilométrage élevé)",
+          "Éviter d'insister : contre-pression néfaste pour le turbo",
+          "Défaillance majeure",
+        ],
+        [
+          "P0299",
+          "Sous-alimentation turbocompresseur (pression basse)",
+          "Durite de suralimentation percée, électrovanne N75 ou géométrie grippée",
+          "Mode dégradé fréquent : dépasser avec extrême prudence",
+          "Défaillance majeure",
+        ],
+        [
+          "P0087",
+          "Pression rampe carburant trop basse",
+          "Filtre à gazole colmaté, régulateur de pression ou pompe haute pression",
+          "Risque de calage brutal : rejoindre un atelier sans tarder",
+          "Défaillance majeure",
+        ],
+        [
+          "P0135",
+          "Circuit de chauffage sonde lambda amont (Banc 1)",
+          "Résistance interne de la sonde coupée ou fusible/faisceau oxydé",
+          "Oui à court terme (mélange moins précis moteur froid)",
+          "Défaillance majeure",
+        ],
+        [
+          "P0128",
+          "Température liquide de refroidissement sous le seuil",
+          "Thermostat (calorstat) bloqué en position ouverte",
+          "Oui, mais le moteur chauffe mal et consomme davantage",
+          "Défaillance majeure si MIL allumé",
+        ],
+        [
+          "P0442 / P0455",
+          "Fuite circuit vapeurs essence EVAP (petite / grosse)",
+          "Bouchon de réservoir mal serré, joint sec ou électrovanne canister",
+          "Oui : vérifier le bouchon de réservoir en premier",
+          "Défaillance majeure si MIL allumé",
+        ],
+        [
+          "P0340",
+          "Dysfonctionnement circuit capteur d'arbre à cames",
+          "Capteur Hall défaillant, connecteur encrassé ou décalage distribution",
+          "Risque de calage ou non-redémarrage : contrôle rapide",
+          "Défaillance majeure",
+        ],
+        [
+          "P0115",
+          "Dysfonctionnement circuit sonde température eau",
+          "Sonde CTN hors tolérance ou mauvais contact électrique",
+          "Prudence : risque de mauvais déclenchement du ventilateur",
+          "Défaillance majeure",
+        ],
+      ],
+      note: "Source : nomenclature générique OBD2 / EOBD (norme ISO 15031-6 / SAE J2012). Un même code peut avoir plusieurs causes mécaniques ou électriques selon la motorisation.",
+    },
+    sections: [
+      {
+        heading: "Comment lire la structure d'un code défaut OBD2 en 5 caractères ?",
+        paragraphs: [
+          "Un code défaut OBD2 (appelé DTC pour Diagnostic Trouble Code) suit une structure standardisée par la norme internationale ISO 15031-6 et SAE J2012. Comprendre ses 5 caractères permet d'identifier immédiatement le périmètre de la panne avant même de chercher la définition exacte du numéro.",
+          "La première lettre désigne la grande famille du véhicule : P (Powertrain) pour le moteur et la transmission, C (Chassis) pour l'ABS et l'ESP, B (Body) pour l'habitacle et les airbags, et U (Network) pour les pertes de communication entre calculateurs sur le bus CAN. Lorsque le voyant moteur s'allume, le code lu commence presque toujours par P.",
+          "Le deuxième chiffre distingue un code générique obligatoire d'un code constructeur. Un 0 (ou 2 pour certains codes étendus comme P2002) indique un code universel commun à toutes les marques. Un 1 (ex. P1351 sur diesel PSA) correspond à un code spécifique au constructeur dont l'intitulé varie selon la marque. Enfin, le troisième chiffre pointe le sous-système concerné et les deux derniers précisent l'anomalie exacte.",
+        ],
+        bullets: [
+          "3e caractère = 0 ou 1 ou 2 : dosage air/carburant (débitmètre, sondes, injection, pression rampe).",
+          "3e caractère = 3 : allumage et ratés de combustion (bougies, bobines, capteurs vilebrequin/arbre à cames).",
+          "3e caractère = 4 : contrôle des émissions auxiliaires (catalyseur, vanne EGR, circuit EVAP).",
+          "3e caractère = 5 : gestion du ralenti et signal de vitesse véhicule.",
+          "3e caractère = 6 : calculateur moteur (ECU) et circuits de sortie internes.",
+        ],
+      },
+      {
+        heading: "Voyant moteur fixe, clignotant ou mode dégradé : peut-on continuer à rouler ?",
+        paragraphs: [
+          "Tous les allumages du voyant moteur (MIL, pour Malfunction Indicator Lamp) n'imposent pas une dépanneuse immédiate. La décision dépend de trois observations simples dès l'apparition du témoin : son comportement lumineux, la réaction mécanique du moteur et la présence éventuelle d'un second voyant rouge.",
+          "Si le voyant est orange fixe et que le moteur tourne rond sans bruit anormal ni hausse de température, le calculateur a relevé un écart sur un capteur ou le dispositif antipollution (sonde lambda, EGR, EVAP, catalyseur). Vous pouvez terminer votre trajet calmement et planifier une lecture des codes dans les jours qui suivent.",
+          "Si le voyant orange s'accompagne d'un mode dégradé (régime bridé autour de 2 500 à 3 000 tr/min, perte de reprise sur voie rapide), le calculateur protège volontairement le turbo ou l'injection contre une surpression ou un défaut de débit. Roulez à vitesse réduite, évitez les dépassements et faites diagnostiquer rapidement un code comme P0299, P2002 ou P0087.",
+          "En revanche, si le voyant moteur clignote — souvent accompagné de secousses à l'accélération et d'une odeur d'essence imbrûlée — il s'agit de ratés de combustion actifs (P0300 à P0304). Le carburant non brûlé s'enflamme dans le catalyseur, ce qui peut faire fondre la céramique interne en quelques minutes : levez le pied et arrêtez-vous dès que la sécurité le permet.",
+        ],
+      },
+      {
+        heading: "Pourquoi un code défaut ne désigne pas toujours la pièce à remplacer ?",
+        paragraphs: [
+          "L'erreur la plus fréquente après une lecture OBD2 consiste à commander directement la pièce mentionnée dans l'intitulé du code. Un calculateur moteur ne « voit » pas une durite fendue ou un faisceau oxydé : il constate seulement qu'une valeur mesurée (pression, oxygène, régime) sort de la fenêtre attendue.",
+          "Prenons l'exemple classique du code P0420 (efficacité du catalyseur inférieure au seuil). Avant d'engager un remplacement de catalyseur coûteux, un diagnostic sérieux vérifie trois causes bien moins onéreuses : une fuite sur le raccord d'échappement qui laisse entrer de l'air frais avant la sonde aval, une sonde lambda vieillissante au signal figé, ou des ratés d'allumage passés qui ont encrassé le bloc.",
+          "Même logique sur un code P0171 (mélange trop pauvre) : remplacer le débitmètre d'air ou une sonde sans inspecter les durites d'admission et le reniflard d'huile mène souvent à un retour du voyant dès le trajet suivant. Avant toute dépense, consultez toujours les données figées (Freeze Frame) enregistrées au moment exact du défaut : régime moteur, température d'eau, charge et corrections de carburant à court et long terme (STFT / LTFT).",
+        ],
+        bullets: [
+          "Test gratuit sur P0301 à P0304 (essence) : inversez la bobine du cylindre en défaut avec celle d'un cylindre sain. Si le code migre (par exemple de P0302 vers P0303), la bobine est bien en cause ; s'il reste sur le même cylindre, orientez-vous vers la bougie, l'injecteur ou la compression.",
+          "Vérification gratuite sur P0442 / P0455 : contrôlez que le bouchon de réservoir est vissé jusqu'au clic et que son joint caoutchouc n'est ni craquelé ni pincé.",
+          "Contrôle préalable sur défauts multiples simultanés : mesurez la tension batterie moteur coupé (une batterie sous 12,2 V provoque des chutes de tension au démarrage qui génèrent des faux codes en cascade sur plusieurs calculateurs).",
+        ],
+      },
+      {
+        heading: "Effacer un voyant moteur avant le contrôle technique : ce que vérifie vraiment le banc OBD",
+        paragraphs: [
+          "Depuis la réforme du contrôle technique de 2018–2019, un voyant moteur allumé ou un code défaut antipollution actif constitue une défaillance majeure entraînant une contre-visite sous 2 mois. Beaucoup d'automobilistes tentent alors d'effacer le voyant juste avant de se présenter au centre, mais cette manipulation échoue presque toujours pour deux raisons techniques.",
+          "Premièrement, effacer la mémoire défaut remet simultanément à zéro les moniteurs de préparation antipollution (statut I/M Readiness : catalyseur, sondes O2, EGR, FAP). Or le banc du contrôleur vérifie que ces autotests internes sont bien « Terminés / Ready ». Tant que le véhicule n'a pas effectué un ou plusieurs cycles de conduite complets — généralement entre 50 et 150 km combinant démarrage à froid, trajet urbain et vitesse stabilisée sur voie rapide — le statut reste incomplet et le centre refuse de valider le test antipollution.",
+          "Deuxièmement, sur les véhicules récents, les défauts liés aux émissions sont stockés en mode 0A (codes permanents). Aucun outil grand public ni même une valise atelier ne peut effacer manuellement un code permanent : seul le calculateur du véhicule le supprime de lui-même une fois la réparation effectuée et trois cycles de conduite conformes validés.",
+        ],
+      },
+      {
+        heading: "Que faire face à un code défaut selon votre véhicule (essence, diesel ou récent avec SGW) ?",
+        paragraphs: [
+          "La conduite à tenir face à un code OBD2 dépend fortement de l'architecture de votre voiture. Sur un moteur essence atmosphérique ou turbo (PureTech, TCe, TSI), les défauts les plus fréquents concernent l'allumage (P0300–P0304), les prises d'air (P0171) et les sondes lambda (P0135, P0420). Une lecture moteur standard via la prise 16 broches suffit dans la grande majorité des cas à isoler le cylindre ou le circuit incriminé.",
+          "Sur un moteur diesel effectuant majoritairement des trajets courts en ville (BlueHDi, dCi, TDI), le trio P0401 (vanne EGR), P2002 (FAP) et P0299 (pression turbo) domine. Attention à une nuance capitale : un code P2002 lié à un capteur de pression différentielle ou une durite fondue ne se résout pas en roulant à haut régime sur autoroute, et un code P242F (cendres accumulées) ne disparaîtra pas avec une régénération forcée car les cendres ne brûlent pas.",
+          "Enfin, si vous conduisez une voiture récente produite à partir de 2018–2019 chez Stellantis (Peugeot, Citroën, DS, Opel, Fiat) ou Renault/Dacia, la présence d'une passerelle de sécurité SGW (Security Gateway) change la donne : la norme européenne EOBD impose que la lecture des codes moteur génériques (P0xxx) reste accessible, mais l'effacement des défauts ou l'accès aux calculateurs ABS, Airbag et FAP peut être bloqué sans authentification constructeur.",
+        ],
+      },
+    ],
+    internalLinks: [
+      {
+        href: "/selecteur-valise-obd2",
+        anchor: "vérifier la compatibilité OBD2 et SGW de votre véhicule dans notre sélecteur gratuit",
+      },
+      {
+        href: "/guides/valise-diagnostic-peugeot-citroen-stellantis-sgw",
+        anchor: "comprendre ce que la passerelle SGW bloque sur Peugeot, Citroën et Stellantis",
+      },
+      {
+        href: "/guides/valise-diagnostic-regeneration-fap",
+        anchor: "approfondir le diagnostic des codes FAP (P2002, P242F) et de la régénération forcée",
+      },
+      {
+        href: "/guides/meilleure-valise-diagnostic-obd2-francais",
+        anchor: "comparer les valises de diagnostic en français sans abonnement",
+      },
+    ],
+    faq: [
+      {
+        question: "Un voyant moteur orange peut-il s'éteindre tout seul sans valise OBD2 ?",
+        answer:
+          "Oui, si l'anomalie était ponctuelle (bouchon de réservoir mal refermé, carburant de mauvaise qualité, faux contact passager). Sur la plupart des véhicules EOBD, le calculateur éteint automatiquement le témoin après 3 cycles de conduite consécutifs sans réapparition du défaut, tout en conservant le code en historique pendant plusieurs dizaines de cycles.",
+      },
+      {
+        question:
+          "Quelle différence entre un code défaut confirmé, en attente (Pending) et permanent (Mode 0A) ?",
+        answer:
+          "Un code en attente (Pending) a été détecté une seule fois et n'allume pas encore le voyant moteur. S'il se reproduit lors du cycle suivant, il devient confirmé et allume le témoin MIL. Un code permanent (Mode 0A) reste enregistré en mémoire protégée même après effacement manuel : il ne disparaît que lorsque le calculateur valide lui-même la réparation en roulant.",
+      },
+      {
+        question: "Une batterie faible peut-elle déclencher plusieurs codes défauts OBD2 en même temps ?",
+        answer:
+          "Oui, c'est un cas très courant en hiver ou sur une voiture peu utilisée. Si la tension chute trop bas au moment d'actionner le démarreur, plusieurs calculateurs (moteur, ABS, direction, réseau CAN) enregistrent simultanément des codes de perte de communication (U0xxx) ou de capteurs hors plage. Avant de remplacer une pièce, contrôlez toujours la batterie et la charge de l'alternateur.",
+      },
+      {
+        question:
+          "Combien de kilomètres faut-il parcourir pour réinitialiser les moniteurs I/M Readiness après réparation ?",
+        answer:
+          "Il n'existe pas un kilométrage unique car chaque constructeur définit son propre cycle de conduite (démarrage à froid, phase de ralenti, vitesse stabilisée entre 70 et 90 km/h puis décélération). En pratique, comptez généralement entre 50 et 150 km de trajets mixtes sur deux ou trois démarrages à froid pour que tous les moniteurs repassent au statut Prêt.",
       },
     ],
   },
