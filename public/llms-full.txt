@@ -18,7 +18,7 @@ Clause : En tant que Partenaire Amazon, VerifMoteur réalise un bénéfice sur l
 ## 3. Boosters de batterie voiture
 - NOCO Boost GB40 (https://verifmoteur.com/noco-boost-gb40) : 1000 A 12 V, essence jusqu'à 6,0 L et diesel jusqu'à 3,0 L, UltraSafe anti-étincelles, recharge en 3 h, jusqu'à 20 démarrages. Budget indicatif : Entre 90 € et 120 €.
 - NOCO Boost GB70 (https://verifmoteur.com/noco-boost-gb70) : 2000 A 12 V, essence jusqu'à 8,0 L et diesel jusqu'à 6,0 L même batterie à plat, UltraSafe, lampe LED 400 lumens. Budget indicatif : Entre 180 € et 230 €.
-- GOOLOO A5 (https://verifmoteur.com/gooloo-a5-booster-compresseur) : 2-en-1 booster 4000 A (essence/diesel jusqu'à 10 L) + compresseur air 160 PSI + charge rapide USB-C 45 W. Budget indicatif : Entre 100 € et 140 €.
+- WOLFBOX 4000A (https://verifmoteur.com/wolfbox-4000a-booster-compresseur) : 2-en-1 booster 4000 A (88,8 Wh, essence/diesel jusqu'à 10 L) + compresseur air 160 PSI + charge rapide 65 W + écran LED. Budget indicatif : Entre 150 € et 190 €.
 
 ## 4. Chargeurs & mainteneurs de batterie
 - CTEK MXS 5.0 (https://verifmoteur.com/ctek-mxs-5-0) : 12 V 5 A voiture & moto, option AGM, compensation de température, mode reconditionnement, mainteneur automatique. Budget indicatif : Entre 65 € et 100 €.

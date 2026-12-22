@@ -742,7 +742,7 @@ export const GUIDES: Guide[] = [
     title: "Meilleur booster de batterie pour voiture diesel en hiver (2026)",
     metaTitle: "Meilleur booster batterie voiture diesel (2026)",
     metaDescription:
-      "Comparatif des meilleurs boosters de démarrage 12V pour moteur diesel : NOCO Boost GB70, NOCO GB40 et GOOLOO A5 2-en-1 avec compresseur.",
+      "Comparatif des meilleurs boosters de démarrage 12V pour moteur diesel : NOCO Boost GB70, NOCO GB40 et WOLFBOX 4000A 2-en-1 avec compresseur.",
     category: "boosters-batterie",
     publishedAt: "2026-12-14",
     updatedAt: "2026-12-14",
@@ -750,7 +750,7 @@ export const GUIDES: Guide[] = [
     image: "/images/noco-boost-gb70.webp",
     imageAlt: "Booster de batterie haute puissance 12V avec pinces renforcées dans un garage",
     answerFirst:
-      "Pour démarrer un gros moteur diesel ou affronter des hivers rigoureux avec une marge maximale, le NOCO Boost GB70 (2000 A, diesel jusqu'à 6,0 L) est la référence la plus sûre. Pour un diesel courant jusqu'à 3,0 L en format compact, le NOCO Boost GB40 (1000 A) suffit largement, tandis que le GOOLOO A5 s'adresse à ceux qui veulent réunir booster 4000 A et compresseur 160 PSI dans un seul boîtier.",
+      "Pour démarrer un gros moteur diesel ou affronter des hivers rigoureux avec une marge maximale, le NOCO Boost GB70 (2000 A, diesel jusqu'à 6,0 L) est la référence la plus sûre. Pour un diesel courant jusqu'à 3,0 L en format compact, le NOCO Boost GB40 (1000 A) suffit largement, tandis que le WOLFBOX 4000A (88,8 Wh) s'adresse à ceux qui veulent réunir booster 4000 A et compresseur 160 PSI dans un seul boîtier.",
     tableHeaders: ["Courant crête", "Diesel max annoncé", "Atout clé"],
     comparisonRows: [
       {
@@ -770,18 +770,18 @@ export const GUIDES: Guide[] = [
         budgetRange: "Entre 90 € et 120 €",
       },
       {
-        productSlug: "gooloo-a5-booster-compresseur",
+        productSlug: "wolfbox-4000a-booster-compresseur",
         role: "Meilleur 2-en-1",
-        criterion1: "4000 A annoncés",
+        criterion1: "4000 A · 88,8 Wh",
         criterion2: "Jusqu'à 10 L",
-        criterion3: "Compresseur 160 PSI + USB-C 45 W",
-        budgetRange: "Entre 100 € et 140 €",
+        criterion3: "Compresseur 160 PSI + Charge 65 W",
+        budgetRange: "Entre 150 € et 190 €",
       },
     ],
     featuredProductSlugs: [
       "noco-boost-gb70",
       "noco-boost-gb40",
-      "gooloo-a5-booster-compresseur",
+      "wolfbox-4000a-booster-compresseur",
     ],
     sections: [
       {
@@ -799,7 +799,7 @@ export const GUIDES: Guide[] = [
         bullets: [
           "NOCO Boost GB40 (1000 A, diesel jusqu'à 3,0 L, essence jusqu'à 6,0 L) : format compact très facile à loger dans la boîte à gants, annoncé jusqu'à 20 démarrages par charge, idéal pour une berline ou un SUV diesel courant jusqu'à 2.0–3.0 L.",
           "NOCO Boost GB70 (2000 A, diesel jusqu'à 6,0 L, essence jusqu'à 8,0 L) : réserve de courant nettement supérieure avec pinces HD renforcées, lampe LED 400 lumens et mode manuel conçu pour les batteries totalement à plat — la référence pour gros diesel, utilitaire ou hivers rigoureux.",
-          "GOOLOO A5 (4000 A annoncés, diesel jusqu'à 10 L + compresseur 160 PSI + USB-C 45 W) : formule 2-en-1 polyvalente qui évite de multiplier les boîtiers dans le coffre tout en servant de batterie externe rapide.",
+          "WOLFBOX 4000A (4000 A annoncés, 88,8 Wh, diesel jusqu'à 10 L + compresseur 160 PSI + charge rapide 65 W) : formule 2-en-1 polyvalente qui évite de multiplier les boîtiers dans le coffre tout en offrant un grand écran LED lisible.",
         ],
       },
       {
@@ -817,7 +817,7 @@ export const GUIDES: Guide[] = [
         bullets: [
           "NOCO Boost GB70 — À choisir si vous roulez en gros diesel (2.5 L à 6.0 L), utilitaire, camping-car ou stationnez dehors en zone froide. À éviter si vous cherchez un format ultra-léger de boîte à gants.",
           "NOCO Boost GB40 — À choisir pour un diesel courant jusqu'à 3,0 L ou une essence familiale avec un encombrement minimal et la sécurité UltraSafe. À éviter pour un gros 4x4 ou utilitaire lourd.",
-          "GOOLOO A5 — À choisir si vous voulez réunir booster de démarrage et gonfleur de pneus 160 PSI dans un seul équipement de coffre. À éviter si vous préférez séparer la batterie du gonfleur de votre réserve de démarrage d'urgence.",
+          "WOLFBOX 4000A — À choisir si vous voulez réunir booster de démarrage 88,8 Wh et gonfleur de pneus 160 PSI dans un seul équipement de coffre. À éviter si vous préférez séparer la batterie du gonfleur de votre réserve de démarrage d'urgence.",
         ],
       },
     ],
@@ -842,7 +842,7 @@ export const GUIDES: Guide[] = [
           "Les modèles dotés de protections anti-étincelles et anti-inversion de polarité (comme les NOCO UltraSafe) sont conçus pour sécuriser les démarrages 12 V sur les véhicules récents, à condition de respecter les bornes de reprise indiquées dans le manuel de la voiture.",
       },
       {
-        question: "Vaut-il mieux acheter un 2-en-1 comme le GOOLOO A5 ou deux appareils séparés ?",
+        question: "Vaut-il mieux acheter un 2-en-1 comme le WOLFBOX 4000A ou deux appareils séparés ?",
         answer:
           "Le 2-en-1 économise de la place et du budget dans le coffre. Deux appareils séparés offrent en revanche une indépendance totale de batterie entre le gonflage des pneus et la réserve de démarrage d'urgence.",
       },
@@ -998,18 +998,18 @@ export const GUIDES: Guide[] = [
         budgetRange: "Moins de 35 €",
       },
       {
-        productSlug: "gooloo-a5-booster-compresseur",
+        productSlug: "wolfbox-4000a-booster-compresseur",
         role: "Option 2-en-1 coffre",
         criterion1: "160 PSI intégrés",
-        criterion2: "Booster 4000 A + gonfleur",
-        criterion3: "Remplace deux appareils dans le coffre",
-        budgetRange: "Entre 100 € et 140 €",
+        criterion2: "Booster 4000 A (88,8 Wh) + gonfleur",
+        criterion3: "Charge rapide 65 W + grand écran LED",
+        budgetRange: "Entre 150 € et 190 €",
       },
     ],
     featuredProductSlugs: [
       "xiaomi-air-compressor-2",
       "astroai-compresseur-sans-fil",
-      "gooloo-a5-booster-compresseur",
+      "wolfbox-4000a-booster-compresseur",
     ],
     sections: [
       {
@@ -1032,14 +1032,14 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "Xiaomi Air Compressor 2 vs AstroAI vs GOOLOO A5 : comment trancher ?",
+        heading: "Xiaomi Air Compressor 2 vs AstroAI vs WOLFBOX 4000A : comment trancher ?",
         paragraphs: [
           "Les trois modèles de notre sélection répondent chacun à une priorité claire dans le coffre :",
         ],
         bullets: [
           "Xiaomi Portable Electric Air Compressor 2 (entre 35 € et 55 €) : le plus abouti ergonomiquement grâce à son châssis monobloc où le flexible se replie directement dans le corps, ses 6 modes préréglés et son moteur annoncé 25 % plus rapide que la génération précédente.",
           "AstroAI sans fil (moins de 35 €) : l'option la plus accessible pour disposer d'un gonfleur 150 PSI à arrêt automatique, avec un écran TrueGauge très lisible qui affiche simultanément la pression cible et la pression mesurée, livré avec sa pochette de rangement.",
-          "GOOLOO A5 (entre 100 € et 140 €) : si vous n'avez pas encore de booster de batterie et voulez tout regrouper dans un seul boîtier de coffre, il combine un compresseur 160 PSI et un booster de démarrage 4000 A annoncés avec charge USB-C 45 W.",
+          "WOLFBOX 4000A (entre 150 € et 190 €) : si vous n'avez pas encore de booster de batterie et voulez tout regrouper dans un seul boîtier de coffre, il combine un compresseur 160 PSI et un booster de démarrage 4000 A (88,8 Wh) avec charge rapide 65 W et grand écran LED.",
         ],
       },
       {
