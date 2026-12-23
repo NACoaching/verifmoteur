@@ -11,7 +11,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 240 € et 300 €",
     budgetBucket: "150-300",
     filterTag: "4-systemes",
-    amazonUrl: "https://link.amazon/B0c4JzZBl",
+    amazonUrl: "https://www.amazon.fr/TOPDON-ArtiDiag600S-r%C3%A9initialisation-lacc%C3%A9l%C3%A9rateur-diagnostics/dp/B09P9KG6GN?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=BTODABF6EJ6N&dib=eyJ2IjoiMSJ9.MAOl1ovArTtrKhiUGP2CngvOCJOdij6iEEn8EBPYfVrpAam3vPGGhTLd8QlDt5wZLJfPSzKutXYXAr2brgYboiHuXnkyabPY17O3UsPcuynWGbrcFJlSW2DBkZzijm_gmIbaV1CKLbFTOCnpnJnJauwlq6YeAehym8aBi977h0u-XpBJW7ZmUl4TTZ8cV_otyczvYw4b5Xirq9QVjMMeg6RWrYvpu0k8YZdZhUAXSuxbyZe5wrTPdVzI8AfqEthHyAM_q7wdu5x_DtMCezcMOtbFT4octGfLsKe_78TqSAw.hv4VKmfasNwK9UQ7RaJ4__2e43pRQMsOneDIRLfqtJA&dib_tag=se&keywords=TOPDON%2BAD600S&qid=1797255611&sprefix=topdon%2Bad600s%2Caps%2C135&sr=8-1-spons&aref=DM9ohOB5v5&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&gaOptInStatus=true&ascsubtag=srctok-255f13cf1b041c1d&btn_type=ss&btn_ref=srctok-255f13cf1b041c1d&linkCode=ll2&tag=verifmoteur-21&linkId=9abb26c237d6895f5c486bb26ffcd623&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/topdon-ad600s.webp",
     imageAlt: "Valise de diagnostic auto autonome avec écran couleur pour 4 systèmes et 9 réinitialisations",
     summary:
@@ -86,7 +86,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 340 € et 420 €",
     budgetBucket: "plus-300",
     filterTag: "bidirectionnel",
-    amazonUrl: "https://link.amazon/B060DIZAt",
+    amazonUrl: "https://www.amazon.fr/Autel-Appareil-Diagnostic-R%C3%A9initialisation-MaxiCheck/dp/B07M9VM5Y9?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3PETUI5DA4685&dib=eyJ2IjoiMSJ9.DVOedGiVB0msE3aLas3Te-UmKiNU-UyGPdSLGlHIzy0hf1HaaVru6EPBrDD5I11rco7honGQko_hDW_MEZeXMdzMBK5hUlfpXyqsMTbgZQY0pETXLBc6Ftix5oxDvX6k_LUJig_O_KuwIyIDeZSb-B-tJZKW6UWRlMKXdH7pAXkPKBPhDFNoMDceKpSDQnNOyxb_cjY5ZZcICDoo2RemXribAz0y4kiwXUdPlKrKBJRA1XS-y4O1wyVniHgNc-0z_9INeECWXcwRu7eSFJSXEHjMo1Cv-u-zzJRY38AycTw.KFrUwBd2OnV0q_L205pwZzvx_4YkiFUkWaGyVjHgNbU&dib_tag=se&keywords=Autel%2BMaxiCheck%2BMX808S&qid=1797255642&sprefix=autel%2Bmaxicheck%2Bmx808s%2Caps%2C132&sr=8-1-spons&aref=LJBU6vnOkG&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&gaOptInStatus=true&ascsubtag=srctok-2a79d475f3991cd7&btn_type=ss&btn_ref=srctok-2a79d475f3991cd7&linkCode=ll2&tag=verifmoteur-21&linkId=1ec41294425b71d7faaa0e43fe5a53ca&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/autel-maxicom-mk808s.webp",
     imageAlt: "Tablette de diagnostic automobile Autel bidirectionnelle avec mallette sur établi",
     summary:
@@ -160,7 +160,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Moins de 45 €",
     budgetBucket: "moins-60",
     filterTag: "lecteur-moteur",
-    amazonUrl: "https://link.amazon/B00KBs6WP",
+    amazonUrl: "https://www.amazon.fr/Version-am%C3%A9lior%C3%A9e-Diagnostic-Universel-Multimarque/dp/B071V7PWM7?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=18MXEDM4QIUB2&dib=eyJ2IjoiMSJ9.MGdpNwlvEOeqTE_AonXmWaK6GaBzfuPyW7hA1fim11uMjTg625RkMc_gnaEWM25SPqh3mFjwIfPVTO3pQtkF1KhKTQc66BXiStdLtA_3fmt6oYc9_9BLthCxCeOohMuzkcc7QgunucQXemwjkH8nI28YcVTy4aBu7649I9bVTTihvHnU9cI_0zgHh2lW3PPulPPkb5qxu_tRMfU0UAJIfIslhaK8aoPW60mG3iO8WW1Ct0Ltk0NL3N-IgBVF7Of9M1hXnVA4bdJhrm-nrTgMiEP_JgtKpTHy3dy2xNp--B8.wp30bqVoPRT58FEO54NZVsdjDNRnVmGOo7cK_QdNRCs&dib_tag=se&keywords=Ancel+AD310&qid=1797255672&sprefix=ancel+ad310%2Caps%2C131&sr=8-1&gaOptInStatus=true&ascsubtag=srctok-3c1637aa23808822&btn_type=ss&btn_ref=srctok-3c1637aa23808822&linkCode=ll2&tag=verifmoteur-21&linkId=be43b6d0fa4e207becbf0f7c6e3b46b5&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/ancel-ad310.webp",
     imageAlt: "Lecteur de codes défauts OBD2 filaire compact Ancel AD310 sur un établi",
     summary:
@@ -308,7 +308,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 50 € et 80 €",
     budgetBucket: "60-150",
     filterTag: "licence-annuelle",
-    amazonUrl: "https://link.amazon/B09d0MJ4S",
+    amazonUrl: "https://www.amazon.fr/TOPDON-Topscan-Bluetooth-Diagnostic-Logiciels/dp/B0C3QQYQ1B?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=NFQV5UZ2SJA5&dib=eyJ2IjoiMSJ9.IJNkjq34VEzUAktnUcE0MtrgrQ0JjE95ipF64HmRZJLUqDMCPFXkXpq31Tb1G8Bq5Mrvl__tEGAA3Eh8pAVsQbJR8j3BlxRIcdJSOQrYhTdFKPTQ_gFm92XROQDx9om9xAzsImazt7umoGQsP6BiMwYihUim9l4VM3EChw3SPjXsESmmQ8bP_NqFpI1ydvQLrO-fQKTA2erdifEDiv2VpmtCDlAH2ozP9rTEPHoJS1B2Y2btlkkmpxSvoEpE-DpX9JQPkXNyjAyWicsh26hgAmjVEwc0UOJBA4lQHDt5rsg.7Usabu1DftLHlcPBfamrN5jjXaBfszWlCXL1rOuC2ak&dib_tag=se&keywords=TOPDON+TopScan&qid=1797255731&sprefix=topdon+topscan%2Caps%2C133&sr=8-1-spons&aref=dCIWVVIXnQ&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&gaOptInStatus=true&ascsubtag=srctok-218bb362536a1702&btn_type=ss&btn_ref=srctok-218bb362536a1702&linkCode=ll2&tag=verifmoteur-21&linkId=964f4db4ffb42b27904775d554ce4ef3&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/topdon-topscan-lite.webp",
     imageAlt: "Dongle de diagnostic OBD2 Bluetooth format poche posé à côté d'un smartphone",
     summary:
@@ -382,7 +382,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 90 € et 120 €",
     budgetBucket: "60-150",
     filterTag: "compact-1000a",
-    amazonUrl: "https://link.amazon/B0gdUUBiu",
+    amazonUrl: "https://www.amazon.fr/NOCO-GB40-Ultrasafe-D%C3%A9marreur-Chargeur/dp/B015TKUPIC?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1JPG40XGIMHO2&dib=eyJ2IjoiMSJ9.8KkF-C7mEr_kkk4h7ukLDzboQYg0hF94qG-Yt6SdD0tq6a5L5MP8L41jNqdXm75QJSXZBgpciNqNoLc4_WBI96BCfQj_sd45d2eWjnroqqWTnoHARRRl-38ge7hEP2tuQvYJ6xR6TaVg7arejNTfeEvnHXIe5V85nCzJXuqsaCRT3oX6zxNtNTDDEGtXiotA_zeY1qSY5Gys6nBfmP5q23k_37VzxuXehyKNMFFHFmSWiuLkQMhbqaAQIjXhjTNwUVuDSs_ZL9JEzuPaGE2NSSAurSeCiWtx0XqrNgdfQQM._5f2JMcTntEEDqfK-bMb3zXN911lwmHnHGna07L3EOM&dib_tag=se&keywords=NOCO%2BBoost%2BPlus%2BGB40%2B%281000A%29&qid=1797255763&sprefix=noco%2Bboost%2Bplus%2Bgb40%2B1000a%2B%2Caps%2C137&sr=8-1-spons&aref=WIfBMyiYRl&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&gaOptInStatus=true&ascsubtag=srctok-286f29d5c5cc5dda&btn_type=ss&btn_ref=srctok-286f29d5c5cc5dda&linkCode=ll2&tag=verifmoteur-21&linkId=e783b1c1d41e08a2d2afba2f7b0d0e00&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/noco-boost-gb40.webp",
     imageAlt: "Booster de batterie lithium compact 1000A avec pinces isolées rouge et noire",
     summary:
@@ -457,7 +457,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 180 € et 230 €",
     budgetBucket: "150-300",
     filterTag: "heavy-2000a",
-    amazonUrl: "https://link.amazon/B0j29GfFl",
+    amazonUrl: "https://www.amazon.fr/NOCO-GB70-anti-%C3%A9tincelles-protection-linversion/dp/B016UG6PWE?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=CHKQP3WVSM5D&dib=eyJ2IjoiMSJ9.AIrG1PUv-vyAqaUlje20lY36UkGHnwtzJu7yb-xRfQYCM7OxycIovH7l0Fh6BUSTBUI5Gn7DEywgwAf2otYhkyu9pHVnSZ9hHuX3Z5SLHYVvMVzTm7ZR8gLjXrBNwfXotToc4F3RJpLFy6j0teOXLXNsGzAMeuBOgbThBu-zGKLkN5FdI2OOLrP6YoTpClqWoOQVt5puZM-KOqkfU5B7SL-EqporcgIXBvSozrK2KY1AsO0mwuxQcFbmlOVKwqCAJCQqwqfY4EfqpjqY1OCzTeaIEewYduF34qWkARzo7gw.B1paYwi9iPi-koG-yqsa57oNrgkSHSpUVuu3w4hKlvQ&dib_tag=se&keywords=NOCO+Boost+HD+GB70+%282000A%29&qid=1797255795&sprefix=noco+boost+hd+gb70+2000a+%2Caps%2C140&sr=8-1-spons&aref=BcKrL8WPNE&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&gaOptInStatus=true&ascsubtag=srctok-39181861a24bd4fb&btn_type=ss&btn_ref=srctok-39181861a24bd4fb&linkCode=ll2&tag=verifmoteur-21&linkId=3ff5f9ccb824c1d7c00d55ba5baa2bba&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/noco-boost-gb70.webp",
     imageAlt: "Booster de démarrage haute puissance 2000A avec pinces renforcées dans un garage",
     summary:
@@ -532,7 +532,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 150 € et 190 €",
     budgetBucket: "150-300",
     filterTag: "combo-compresseur",
-    amazonUrl: "https://link.amazon/B07G4CQ8Q",
+    amazonUrl: "https://www.amazon.fr/WOLFBOX-Batterie-24000mAh-Compresseur-D%C3%A9marreur/dp/B0DWRYJWKG?pd_rd_w=JKyzu&content-id=amzn1.sym.920a78b6-eab8-4467-85f4-fb9a924af45c&pf_rd_p=920a78b6-eab8-4467-85f4-fb9a924af45c&pf_rd_r=AY2466QTMY3Q6XYJY2RK&pd_rd_wg=AqXL9&pd_rd_r=6011c496-8a26-4979-9d07-02e10124aef7&pd_rd_i=B0DWRYJWKG&th=1&gaOptInStatus=true&ascsubtag=srctok-5072a468ccf65c47&btn_type=ss&btn_ref=srctok-5072a468ccf65c47&linkCode=ll2&tag=verifmoteur-21&linkId=d2fb581b91afb8836a5b68193984222a&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/wolfbox-4000a-booster-compresseur.webp",
     imageAlt: "Booster de batterie multifonction avec flexible de compresseur d'air 160 PSI et pinces 12V",
     summary:
@@ -607,7 +607,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 65 € et 100 €",
     budgetBucket: "60-150",
     filterTag: "5a-polyvalent",
-    amazonUrl: "https://link.amazon/B0dH4DzGm",
+    amazonUrl: "https://www.amazon.fr/CTEK-MXS-5-0-Chargeur-Batterie/dp/B00DEID79G?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1PZE8FLGSX31F&dib=eyJ2IjoiMSJ9.rg-uHSVCPpR43otGZAMFcCsGJk24R9DIVZoIAlazJvp-nx2eXoGryXJE1YXANkEhTJXWoPiX8KXM-xNgNX-EY5ZM0h_-zu-tzVvAzmcr2nWu_md2k3qMVh5LfI1AJFiJIc8vLSPobQnHDBJCRz1CqDSgSudCFK-fWfY__DBtv1dtdDPdRK7t0Toxo-wbhot8zGokiEWcZDM6By-J43uDRBw9RTzYtU35a5X0v68jfZRbpujMynE_rlfL0ax4QpI2tOsS20GUWX92IgnTGtAeSPd2IVDqzaZUPG-3b-mRE88.ZkFCg_-nnWF-7vEbXx9zfCwn0HdM6W5IgW2T6cVw_-4&dib_tag=se&keywords=CTEK%2BMXS%2B5.0&qid=1797255870&sprefix=ctek%2Bmxs%2B5.0%2Caps%2C147&sr=8-1&th=1&gaOptInStatus=true&ascsubtag=srctok-27f8f4fc148c8eac&btn_type=ss&btn_ref=srctok-27f8f4fc148c8eac&linkCode=ll2&tag=verifmoteur-21&linkId=735b4811f5fc6d9bfa3542e7f72be5ac&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/ctek-mxs-5-0.webp",
     imageAlt: "Chargeur mainteneur de batterie 12V 5A gris et noir relié à une batterie sur établi",
     summary:
@@ -681,7 +681,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 95 € et 125 €",
     budgetBucket: "60-150",
     filterTag: "10a-rapide",
-    amazonUrl: "https://link.amazon/B0bC4xRGS",
+    amazonUrl: "https://www.amazon.fr/NOCO-GENIUS10EU-Intelligent-Enti%C3%A8rement-Compensation/dp/B0828L97QF?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3KX0M7L6JOBYH&dib=eyJ2IjoiMSJ9.BIwQD6rtwVRhtyYs5rxT7iJI41jdqcT9q19fn7_FXYV9VXP7AH55KNdfdO0S8TTD8-QoefVc2JjGFnCRUMwA0uAVFMH0j42iNXO1seXDuFnvbVUnlQWYwucpJCgMGUo9y8hANeKNKZ9tE3jT33Cg7eMhCKNEwfDmOAKj1Be3kYCsjiWQgok37burDKv5IofpctCZHsUcQSqYlJpIVrg2W2szoZJdVhtSJQM8TPmRKINkEi8bkUi7voyoHOy1dNxWAmd0a-PYioEVb3OAn4rdYR6ETTVCeuDCeOCgDcBqZ5U.P5zLBR_RrJ3Jv23WA-fSMzpZxvRlR6ZfB9RIJgtCazY&dib_tag=se&keywords=NOCO+GENIUS5+%285A%29&qid=1797255904&sprefix=noco+genius5+5a+%2Caps%2C193&sr=8-1-spons&aref=B8CFthZFbl&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1&gaOptInStatus=true&ascsubtag=srctok-1534baa6dec132e0&btn_type=ss&btn_ref=srctok-1534baa6dec132e0&linkCode=ll2&tag=verifmoteur-21&linkId=e3eb65e57db53faa6f337d549ff21741&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/noco-genius10.webp",
     imageAlt: "Chargeur intelligent de batterie 10A noir robuste avec pinces sur sol de garage",
     summary:
@@ -755,7 +755,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 35 € et 55 €",
     budgetBucket: "moins-60",
     filterTag: "modes-prereglables",
-    amazonUrl: "https://link.amazon/B09fnpiXX",
+    amazonUrl: "https://www.amazon.fr/Xiaomi-Portable-Electric-Compressor-gonfleur/dp/B0CBBP8BQX?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=TWA0KMMK7210&dib=eyJ2IjoiMSJ9.eGol5ORC7PJUTFKPJAAjNTHyRa2hwN-js6C2wdSr0o9ig6fSk2sloDlefAWbrlUE1MsRuOWRMbkk5532nxJOauuzEf1pWakPb1nK8UM7wgxDaDPmDoO2jdG3VCXAQxpk2Whqx2dRFXl17DgMeKEME1Qy2IOUAHez1cfvxm8H-uw6HxbzaULpTqVklbvJSl1FIsVfKI8RILFp-XK1PAIT5mdRaGvPWDSihxsQ2dkb-fdXf9iU8Qamz_X1kmVF4EjLJOrJ2m1tnuK1bHHVolQusZpJkRg1NoMxt9EkUAPKU5w.yTt6GHeKGa8ryYCUbs0f543HZneGJA1On2bMpbIAbf4&dib_tag=se&keywords=Xiaomi%2BPortable%2BElectric%2BAir%2BCompressor%2B2&qid=1797255957&sprefix=xiaomi%2Bportable%2Belectric%2Bair%2Bcompressor%2B2%2Caps%2C162&sr=8-1&th=1&gaOptInStatus=true&ascsubtag=srctok-4e1504efd1949280&btn_type=ss&btn_ref=srctok-4e1504efd1949280&linkCode=ll2&tag=verifmoteur-21&linkId=f678a499fd3ff4c755a85169e52a0cd1&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/xiaomi-air-compressor-2.webp",
     imageAlt: "Compresseur de pneu sans fil noir minimaliste posé près d'une roue de voiture",
     summary:
@@ -829,7 +829,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Moins de 35 €",
     budgetBucket: "moins-60",
     filterTag: "petit-budget",
-    amazonUrl: "https://link.amazon/B00KyMMX3",
+    amazonUrl: "https://www.amazon.fr/AstroAI-Compresseur-Portatif-L7-Rechargeable/dp/B0CS3B7MD8?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=21J7HXDC0T5EX&dib=eyJ2IjoiMSJ9.h0-EvjbFvq7x2mx7T-rIP5S5TljdyY0-zekPOPkpd6S25GIFfQUb96rGU8WvsdBQslc939DNrNfV5e01twno83Vl2VijiPI8I7QtluZ2W1i6XwlXu_zeiiB6sXL7Vfv1ROsmNUYB5aUc-fe63rOQrkJco2_ZvzW5ZhUeeTKScElVQjOSH_3eRGvCaat0bIu1oycv-dfx3KWVmpyCFE7YbY-TbilmkWsApm6YiUK3gtLatyfCAgRHFDWp0gJ8Ek68mX7gREancvK5tJT9jXiJbpjdQJM5rNw7qfLe-7VNsdw.kPadlFlL8lPeXHZuB0BaKUMx0q0Wulf6dB4-TZx99Mw&dib_tag=se&keywords=AstroAI%2BCompresseur%2Bsans%2Bfil&qid=1797255994&sprefix=astroai%2Bcompresseur%2Bsans%2Bfil%2Caps%2C94&sr=8-1-spons&aref=8KUcvVyNBr&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1&gaOptInStatus=true&ascsubtag=srctok-7a22cf4bd8cbd1a0&btn_type=ss&btn_ref=srctok-7a22cf4bd8cbd1a0&linkCode=ll2&tag=verifmoteur-21&linkId=8abc5149bdba0f1e44e93e1e86f409a4&gaOptInStatus=true&ref_=as_li_ss_tl",
     image: "/images/astroai-compresseur-sans-fil.webp",
     imageAlt: "Petit compresseur de pneu sans fil noir à accent orange avec flexible et pochette sur établi",
     summary:
