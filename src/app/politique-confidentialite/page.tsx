@@ -5,7 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
   description:
-    "Politique de confidentialité, gestion des données et cookies du site VerifMoteur.",
+    "Politique de confidentialité de VerifMoteur : gestion des données, absence de compte utilisateur, fonctionnement local des outils et transparence affiliation.",
   alternates: { canonical: `${SITE_CONFIG.domain}/politique-confidentialite` },
 };
 
