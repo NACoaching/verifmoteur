@@ -67,6 +67,7 @@ export default async function GuideDetailPage({
     author: {
       "@type": "Person",
       name: SITE_CONFIG.author.name,
+      url: `${SITE_CONFIG.domain}/a-propos`,
     },
     publisher: {
       "@type": "Organization",
@@ -100,7 +101,10 @@ export default async function GuideDetailPage({
             {SITE_CONFIG.author.initials}
           </span>
           <span>
-            Par <strong className="text-zinc-900">{SITE_CONFIG.author.name}</strong>
+            Par{" "}
+            <Link href="/a-propos" className="font-semibold text-zinc-900 hover:text-amber-600 transition-colors">
+              {SITE_CONFIG.author.name}
+            </Link>
           </span>
           <span>·</span>
           <span>Publié le {guide.publishedAt}</span>
