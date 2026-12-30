@@ -234,7 +234,7 @@ export const PRODUCTS: Product[] = [
     budgetRange: "Entre 130 € et 170 €",
     budgetBucket: "60-150",
     filterTag: "sans-abonnement",
-    amazonUrl: "https://link.amazon/B0fLwwksA",
+    amazonUrl: "https://www.amazon.fr/dp/B085923XM3?tag=verifmoteur-21",
     image: "/images/klavkarr-210.webp",
     imageAlt: "Boîtier de diagnostic OBD2 Bluetooth noir mat posé près d'un smartphone dans un habitacle",
     summary:
